@@ -63,6 +63,6 @@ See `verification-debt.yaml` for details.
 3. Checked against the Assignment Instructions PDF (12/16): TN optional; word ranges set. Remaining assignment items: read READING_A_CASE.md; May's background source; market-size and competitor sources for the Supplement; VERIFICATION_PLEDGE.md; PDF exports with AI disclaimer; two-page report; public repo
 4. Record where the Q4 call transcript PDF came from
 5. Remove the duplicate Q3 release PDF from `case-study/` (identical copy is in `sources/financial/`); awaiting author OK
-6. Before making the repo public: remove/reduce licensed full-text sources (see Open Questions)
+6. Licensed full texts withheld (Dec. 16): moved to git-ignored `sources/_private/`, stubs left in place, git history rewritten; backup bundle in `sources/_private/`. Still to do: author force-pushes; trim the two May-passages files to the quotes the case uses; quote licensed sources only in short excerpts
 
 *Last session: 2026-12-16 (Session 2). See ai-usage-log.md for the full record.*
