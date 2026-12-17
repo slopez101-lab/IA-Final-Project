@@ -3,6 +3,17 @@
 
 *Prepared for ITEC-617, Kogod School of Business, American University, Fall 2026. Draft of Dec. 16, 2026. Bracketed numbers, e.g. [#5], refer to the sources listed in the Additional Sources document.*
 
+
+> **AI-Assisted Case Study**: This case study was developed using AI-assisted research
+> and writing tools, following the Agentic AI Case Study Development methodology
+> (v4.5.0). Quotations and data points were traced to the dated sources listed in the
+> bibliography of the Additional Sources document, and the verification checks run on
+> this package are recorded in its quality report (`verify-all-2026-12-16.log` and
+> `verification-debt.yaml` in the project repository); any claims that remain
+> unverified are disclosed there. The case is intended for educational discussion
+> purposes. It does not represent the views of Deere & Company or any individuals
+> mentioned herein.
+
 ---
 
 ## 1. Purpose
@@ -65,3 +76,13 @@ The case follows Deere and two competitors, CNH Industrial and AGCO. All three, 
 - **Stipulated order:** A court order whose terms the parties agree (general); it has the force of law once a judge signs it [#3].
 - **VRT (variable-rate technology):** Equipment that varies the rate of seed, fertilizer, lime or pesticide within a field [#15].
 - **Yield monitor / yield map:** Harvester sensors that measure grain yield by location, and the field maps built from them [#15].
+
+---
+
+### About This Case
+
+- **Prepared for**: ITEC-617 at Kogod School of Business, American University, Fall 2026
+- **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
+- **AI tools used**: Claude (Anthropic), through Claude Code and the Claude app
+- **Source verification**: Quotes and data points traced to dated sources; see the quality report for what was checked and what remains open
+- **Date completed**: December 16, 2026

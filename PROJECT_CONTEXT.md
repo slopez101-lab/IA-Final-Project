@@ -16,9 +16,9 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 **Phase**: All three required documents drafted Dec. 16. Independent full check run Dec. 16, 8:11 PM (Session 4, `verify-all-2026-12-16.log`): 1 error (Purdue 44% figure misdated 2025 → 2024) and several overstatements, all corrected at 8:21–8:23 PM. Current word counts: Additional Sources 4,857; Main Case 2,546; Supplement 1,320. **Next: a fresh session re-checks the corrections** (did each fix land; did anything new break), then disclaimers, PDF export, Verification Pledge, two-page report
 
 **Documents** (order from `documents.required`):
-- [x] Additional Sources — drafted Dec. 16, `case-study/JohnDeere_Additional_Sources.md`, 4,712 words after adding §2.6 (was 4,322) (target 4,000; range 3,000–5,000). 30 quotations all script-matched to sources; self-checked only, independent check pending
-- [x] Main Case — drafted Dec. 16, `case-study/JohnDeere_Case.md`, 2,490 words (target 2,500; range 1,500–3,000). Opening: Nov. 25 earnings call. Sentence-level checks of all sections + cross-document check (verify-*.log); self-checked only
-- [x] Supplement — drafted Dec. 16, `case-study/JohnDeere_Supplement.md`, 1,308 words (target 1,200, +9%; range 500–1,500). Sentence-level checks while writing; Sections 1–3 strict re-check logged
+- [x] Additional Sources — drafted Dec. 16, `case-study/JohnDeere_Additional_Sources.md`, ~4,860 words of content, ~4,995 with the header disclaimer and a short methodology note added Dec. 16 (Session 5; note trimmed to stay under the 5,000 maximum) (target 4,000; range 3,000–5,000). 30 quotations all script-matched to sources; self-checked only, independent check pending
+- [x] Main Case — drafted Dec. 16, `case-study/JohnDeere_Case.md`, 2,537 words of content (~2,710 with disclaimers) (target 2,500; range 1,500–3,000). Opening: Nov. 25 earnings call. Sentence-level checks of all sections + cross-document check (verify-*.log); self-checked only
+- [x] Supplement — drafted Dec. 16, `case-study/JohnDeere_Supplement.md`, 1,320 words of content (~1,490 with disclaimers) (target 1,200, +9%; range 500–1,500). Sentence-level checks while writing; Sections 1–3 strict re-check logged
 - [ ] Teaching Note — not started (not writing: optional and ungraded per the Assignment Instructions; author decided Dec. 16 and removed it from `documents.required`)
 
 ## Source Quality

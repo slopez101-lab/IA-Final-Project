@@ -2,6 +2,17 @@
 
 *Prepared for ITEC-617, Kogod School of Business, American University, Fall 2026. Draft of Dec. 16, 2026. Bracketed numbers, e.g. [#5], refer to the sources listed in the Additional Sources document.*
 
+
+> **AI-Assisted Case Study**: This case study was developed using AI-assisted research
+> and writing tools, following the Agentic AI Case Study Development methodology
+> (v4.5.0). Quotations and data points were traced to the dated sources listed in the
+> bibliography of the Additional Sources document, and the verification checks run on
+> this package are recorded in its quality report (`verify-all-2026-12-16.log` and
+> `verification-debt.yaml` in the project repository); any claims that remain
+> unverified are disclosed there. The case is intended for educational discussion
+> purposes. It does not represent the views of Deere & Company or any individuals
+> mentioned herein.
+
 ---
 
 ## Through the Cycle
@@ -64,7 +75,7 @@ All of these figures came from Deere.
 
 People outside Deere saw a slower, more cautious market. In an August 2026 survey of 258 *Progressive Farmer* subscribers, nearly half described themselves as "fast followers" who wait to see proven results on other farms; another 32% said they wait until a technology is widely used, and 12% said they are usually among the first to try new tools. Sixty-two percent said return on investment, or the anticipated payback, is most important when considering a new technology, and 44% named high up-front cost as the biggest barrier [#4]. "Technology is a help, but you've got to know how to maneuver around it," said Jeff Olson, a farmer in Mount Pleasant, Iowa [#4].
 
-Many of the dealers who apply crop inputs for farmers were not profiting from weed-detecting sprayers. In Purdue University's survey of agricultural input dealers, machine-vision weed detection on sprayers was among the three services on which dealers most often lost money: when the question was asked in 2024, 44% of the dealers reporting on it did not break even. In 2025, seven percent of the herbicide applications the dealers made used the technology [#16].
+Many of the dealers who apply crop inputs for farmers were not profiting from weed-detecting sprayers. In Purdue University's survey of agricultural input dealers, machine-vision weed detection on sprayers was among the three services on which dealers most often lost money: when the question was asked in 2024, 44% of the dealers reporting on it did not break even. Among dealers surveyed in 2025, seven percent of herbicide applications used the technology [#16].
 
 Earlier precision tools took years to spread and paid modestly. Automated guidance was used on 5.3% of planted U.S. corn acres in 2001 and 58% in 2016 [#15]. Research summarized by USDA economists found positive but small effects on farmers' net returns: 1.8% for soil and yield mapping, 1.5% for guidance systems and 1.1% for variable-rate technology [#15].
 
@@ -72,7 +83,7 @@ A trade publication went further. Writing in AgNavigator, published by William R
 
 ## Trust: Data and Repair
 
-Deere's data strategy depended on farmers' willingness to share. "This depth in data only works because farmers trust us with it," May told investors [#8, p. 12]. In September 2026, alongside the JD assistant, Deere published a Farmer Data Commitment. Among its ten points: "John Deere does not sell your farm data," and farmers may turn off the flow of their data to third parties at any time. It also states that Deere uses farm data and aggregated, anonymized data to improve machine performance and insights [#12]. Bloomberg reported that some growers had grown reluctant to report their harvest figures to the USDA and other organizations, worried that the information might be misused [#10].
+Deere's data strategy depended on farmers' willingness to share. "This depth in data only works because farmers trust us with it," May told investors [#8, p. 12]. In September 2026, alongside the JD assistant, Deere published a Farmer Data Commitment. Among its ten points: "John Deere does not sell your farm data," and farmers may turn off the flow of their data to third parties at any time. It also states that Deere uses farm data and aggregated, anonymized data to improve machine performance and insights [#12]. Bloomberg noted that concerns about data misuse had made some growers hesitant to share their harvest numbers with the USDA and others [#10].
 
 Trust had been tested on repair. In a 2022 class-action suit, farmers alleged that Deere kept repair work for its own dealers by restricting what owners and independent mechanics could fix [#9, #11]. Deere settled in April 2026, subject to court approval, with no finding of wrongdoing and a $99 million settlement fund [#11, #9]. Farmers' advocates were skeptical. "The disparity continues," Rob Larew, president of the National Farmers Union, told the *Wall Street Journal* [#9]. In July, the Federal Trade Commission and five states settled their own lawsuit, which had alleged that Deere limited farmers' and independent mechanics' access to repair tools. The proposed order, which takes effect once a federal judge approves it, would require Deere for ten years to make available to them, on fair and reasonable terms, the same repair resources, including software, that it provides to its dealers [#3].
 
@@ -80,7 +91,7 @@ Trust had been tested on repair. In a 2022 class-action suit, farmers alleged th
 
 Two of Deere's competitors described the same downturn and made different choices. At CNH Industrial, third-quarter agriculture sales fell 2% to $2.9 billion. Company-wide research and development expense fell to $223 million in the quarter from $281 million a year earlier, though it was roughly flat for the first nine months, at $685 million [#17]. CNH said it would put about $15 million of this year's tariff refunds toward accelerating its precision-technology R&D, and it reached an agreement with Kobelco regarding its construction business that, CEO Gerrit Marx said, "positions CNH as the largest pure-play agriculture machinery OEM, with the ability to invest organically and inorganically as the agriculture industry moves toward recovery" [#17].
 
-AGCO reported third-quarter sales down 8.6%, in what its chief executive called "the weakest global industry demand environment in more than a decade" [#18]. Its engineering expenses, the spending line AGCO reports and not directly comparable with R&D, rose to $395.7 million for the first nine months from $356.8 million [#18]. AGCO's PTx offering is technology that can be fitted to machines farmers already own. "Through PTx," said Eric Hansotia, AGCO's Chairman, President and CEO, "farmers can add automation, autonomy and other advanced capabilities to existing equipment across virtually any brand, gaining the benefits of the latest technology without purchasing an entirely new machine" [#18].
+AGCO reported third-quarter sales down 8.6%, in what its chief executive called "the weakest global industry demand environment in more than a decade" [#18]. AGCO reports engineering expense rather than R&D; its engineering expenses rose to $395.7 million for the first nine months from $356.8 million [#18]. AGCO's PTx offering is technology that can be fitted to machines farmers already own. "Through PTx," said Eric Hansotia, AGCO's Chairman, President and CEO, "farmers can add automation, autonomy and other advanced capabilities to existing equipment across virtually any brand, gaining the benefits of the latest technology without purchasing an entirely new machine" [#18].
 
 Deere's software also reached beyond its own machines. May said its approach to machine integration lets customers "manage their entire fleet, regardless of brand" in Operations Center [#8, p. 12].
 
@@ -99,3 +110,13 @@ Each path carried a risk. Cutting could leave Deere behind if the recovery came 
 3. In a downturn, is pay-per-acre pricing a strength or a weakness for Deere?
 4. CNH's quarterly R&D fell, AGCO sells technology for machines farmers already own, and Deere kept spending. Which approach best fits a cyclical industry, and why?
 5. How do the repair settlements and farmers' data concerns affect a strategy built on farm data?
+
+---
+
+### About This Case
+
+- **Prepared for**: ITEC-617 at Kogod School of Business, American University, Fall 2026
+- **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
+- **AI tools used**: Claude (Anthropic), through Claude Code and the Claude app
+- **Source verification**: Quotes and data points traced to dated sources; see the quality report for what was checked and what remains open
+- **Date completed**: December 16, 2026

@@ -244,3 +244,21 @@ To resume, say: *"Please read ai-usage-log.md and PROJECT_CONTEXT.md to catch up
 3. Then: AI methodology disclaimer in each document and PDF export to `exports/` (§2.6), `VERIFICATION_PLEDGE.md`, the two-page report (§2.7).
 4. Before making the repo public: trim the two May-passages files; remove the duplicate Q3 PDF in `case-study/` (author's OK); check whether the FY2026 10-K has been filed.
 5. Commit and push this session's changes in GitHub Desktop (5 files changed plus the new verify-all log).
+
+---
+
+## Session 5 — Wednesday, December 16, 2026, 8:25 PM PT
+
+### Opening entry
+
+**Where we left off last session:** Session 4 ran the independent check (`verify-all-2026-12-16.log`) and made the corrections; a session that did not make them was to re-check them.
+
+**Plan for today:** Re-check the Session 4 corrections against their sources; then add disclaimers (assignment §2.6).
+
+### Log of work
+
+| Time (PT) | Action | Key prompt used | Helpful AI output | Corrected / verified |
+| --- | --- | --- | --- | --- |
+| 8:25–8:26 PM | Re-checked the Session 4 corrections: matched the log's frozen checksums to commit `241f8c5`, diffed against `d3be46c`, and compared each changed passage with its source file | "Please re-check the Session 4 corrections listed in verify-all-2026-12-16.log…" | F1, W1–W4, W7, W8, N1, N3–N6 confirmed against Purdue p. 6/18, May podcast passages, AgNavigator, DTN, Deere Q4 release | Found 2 new problems: the N2 rewrite was ungrammatical and presented a note from the capture file as AGCO's; the W5 rewrite still followed Bloomberg clause by clause. Also the Purdue "they" now pointed at 2024 respondents for a 2025 figure, and word counts were stale |
+| 8:28–8:32 PM | Fixed those four items and added publication-ready disclaimers (header in all three documents, "About This Case" footer, AI Development Methodology Note in Additional Sources); updated `verification-debt.yaml` and word counts | "okay. lets good. Lets move to the next part" (author chose publication-ready, Claude as the AI tool, fix first) | Disclaimer and methodology note worded to match what was actually done, including the open debt items | Full note pushed Additional Sources to ~5,480 words, past the 5,000 maximum. Author chose to shorten it: folded the footer into a ~90-word note and shortened the closing line, so it now fits |
+| 8:33–8:36 PM | Self-checked Session 5's four rewordings and the new disclaimer text against sources #10, #16, #18, the verify logs and `verification-debt.yaml` | "re-check my edits" | All four passages match their sources with no copied runs; disclaimer claims match the record | One wording issue found: the note says "All sources are public", but several (WSJ, Bloomberg, FactSet transcripts) are licensed; suggested "published". Self-check only: the debt item stays open until another session re-checks |

@@ -3,6 +3,17 @@
 
 *Prepared for ITEC-617, Kogod School of Business, American University, Fall 2026. Draft of Dec. 16, 2026.*
 
+
+> **AI-Assisted Case Study**: This case study was developed using AI-assisted research
+> and writing tools, following the Agentic AI Case Study Development methodology
+> (v4.5.0). Quotations and data points were traced to the dated sources listed in the
+> bibliography of the Additional Sources document, and the verification checks run on
+> this package are recorded in its quality report (`verify-all-2026-12-16.log` and
+> `verification-debt.yaml` in the project repository); any claims that remain
+> unverified are disclosed there. The case is intended for educational discussion
+> purposes. It does not represent the views of Deere & Company or any individuals
+> mentioned herein.
+
 ---
 
 ## 1. Overview
@@ -149,7 +160,7 @@ Farmers want proof before they buy. In an August 2026 survey of 258 *Progressive
 > "Technology is a help, but you've got to know how to maneuver around it"
 > — Jeff Olson, Mount Pleasant, Iowa, quoted by DTN/*Progressive Farmer*, Aug. 7, 2026 [#4]
 
-Many dealers who sold weed-detection services were not making money on them. In Purdue University's 2024 survey of agricultural input dealers (reported in its 2025 report; the question was not repeated in 2025), machine-vision weed detection on sprayers was one of the three biggest money losers, with 44% of responding dealers reporting they did not break even on it. In 2025, only 7% of the herbicide applications they made used the technology [#16].
+Many dealers who sold weed-detection services were not making money on them. In Purdue University's 2024 survey of agricultural input dealers (reported in its 2025 report; the question was not repeated in 2025), machine-vision weed detection on sprayers was one of the three biggest money losers, with 44% of responding dealers reporting they did not break even on it. Among dealers surveyed in 2025, only 7% of herbicide applications used the technology [#16].
 
 The measured returns to earlier precision technologies are positive but small. USDA economists summarize research finding positive effects on farmers' net returns of
 
@@ -306,6 +317,12 @@ Entries before 2025 come from Deere's own biography of May [#19] or Deere's rele
 
 ---
 
+## AI Development Methodology Note
+
+Claude (Anthropic) drafted this package under the author's direction, using the Agentic AI Case Study Development Starter Kit v4.5.0 (completed Dec. 16, 2026). All sources are public; no one at Deere was interviewed. Every quotation was matched by script to its cited source, and May's transcript passages were checked against page images or audio. Separate Claude sessions checked the package independently and re-checked the corrections; these are not a human review. Two verification-debt items remain open (see the quality report). Deere's FY2026 Form 10-K was not yet filed.
+
+---
+
 ## 5. Bibliography
 
 Numbers match the citations above. Each entry gives the date, a link, what the source contributes, and who produced it (**Company**, **Interested** or **Independent**). All sources were accessed on Dec. 16, 2026. Sources marked † are copyrighted: their full text is kept by the author and is not published in this repository; follow the link to read the original.
@@ -347,4 +364,4 @@ Numbers match the citations above. Each entry gives the date, a link, what the s
 
 ---
 
-*Sources: 20 (Company 9, Interested 4, Independent 7). All quotations were matched against the source files by script; May's quotations come from passages checked against page images [#8] or audio [#13]. This document was drafted and checked by the same AI session that gathered the sources, under the author's direction. An independent check (verify-all, Dec. 16, 2026, by a fresh session) found one misdated figure and several overstatements; these were corrected and the corrections are awaiting re-check by another session.*
+*Sources: 20 (Company 9, Interested 4, Independent 7). How the package was drafted and checked is described in the AI Development Methodology Note above.*
