@@ -6,7 +6,7 @@
 | Derived from | `transcripts/deere-fy26-q4-earnings-call-transcript-ocr-capture-2026-12-16.md` (OCR text) |
 | Verification | Dec. 16, 2026: the AI compared every May passage (pages 6, 10, 11, 12, 15, 16) word by word against the PDF page images. Wording matched throughout. Only OCR misreadings were corrected, each to match the page image (listed below). Line breaks from the page layout were joined into paragraphs |
 | Status | **VERBATIM (verified against page images)** for the passages below only. Other speakers in #8 remain OCR and unverified |
-| Who verified | The same AI session that captured the source. The author should spot-check at least one passage (e.g. page 6) before relying on this |
+| Who verified | The same AI session that captured the source. **Author spot-check done Dec. 16, 2026, 7:18 PM:** the page 6 key passage matches the PDF |
 
 **OCR corrections made (to match the page image):**
 - "|" read for capital "I": 6 lines (pages 6, 12, 16)

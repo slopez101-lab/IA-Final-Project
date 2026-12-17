@@ -13,5 +13,16 @@
 #     source_needed: "Q4 earnings report or 10-K filing"
 #     status: unverified
 #     date_added: "2026-02-23"
-last_updated: "2026-02-23"
-items: []
+last_updated: "2026-12-16"
+items:
+  - claim: "All 30 quotations in the Additional Sources match their source files"
+    document: "Additional Sources"
+    source_needed: "Independent re-check (fresh session or the author); the matching was done by the drafting session"
+    status: flagged
+    date_added: "2026-12-16"
+  - claim: "May's Q4 call passages (#8) match the transcript page images"
+    document: "Additional Sources"
+    source_needed: "Author spot-check of at least one passage (e.g., p. 6) against the PDF in sources/_private/transcripts/"
+    status: verified
+    resolution: "2026-12-16, 7:18 PM: author compared the p. 6 key passage (\"Our strategy is to keep investing and innovating through the cycle...\") with the PDF page by eye; it matches"
+    date_added: "2026-12-16"

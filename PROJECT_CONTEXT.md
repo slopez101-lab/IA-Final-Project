@@ -13,12 +13,12 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Source Collection complete — 20 sources, GREEN; next: write Additional Sources (outline approved Dec. 16)
+**Phase**: Writing — Additional Sources drafted Dec. 16 (4,322 words); next: Main Case
 
 **Documents** (order from `documents.required`):
-- [ ] Additional Sources — not started (target 3,000 words, a floor not a ceiling)
+- [x] Additional Sources — drafted Dec. 16, `case-study/JohnDeere_Additional_Sources.md`, 4,322 words (target 4,000; range 3,000–5,000). 30 quotations all script-matched to sources; self-checked only, independent check pending
 - [ ] Main Case — not started (target 2,500)
-- [ ] Supplement — not started (target 1,500)
+- [ ] Supplement — not started (target 1,200)
 - [ ] Teaching Note — not started (not writing: optional and ungraded per the Assignment Instructions; author decided Dec. 16 and removed it from `documents.required`)
 
 ## Source Quality
@@ -53,12 +53,12 @@ See `verification-debt.yaml` for details.
 - **Before making the repo public:** remove or reduce full-text copies of licensed sources: #9 WSJ, #10 Bloomberg (personal/subscriber copies), #7–#8 FactSet transcripts, #13 NBIM podcast transcript, and #14 AgNavigator article. See templates/SOURCE_ACQUISITION.md, "Protecting Yourself and Your Sources"
 
 - Teaching Note: **optional and ungraded** (Assignment Instructions, 12/12/2026). Author decided Dec. 16 not to write one; removed from `documents.required`.
-- Additional Sources range (3,000–5,000) to confirm against the Assignment Instructions PDF.
+- Before the Main Case: author should read READING_A_CASE.md (assignment requires it before drafting) and spot-check one May passage in #8 against the PDF page image.
 - Unverified claims from the topic rationale: segment name/reporting (needs 10-K/10-Q); HBS cases are paid secondary sources.
 
 ## Next Steps
 
-1. Write the Additional Sources document (quote May only from the two verified-passages files)
+1. ~~Write the Additional Sources document~~ done Dec. 16. Next: Main Case (offer 2–3 opening scenes; write section by section)
 2. Add the FY26 10-K when filed: **not filed as of Dec. 16, ~6:37 PM PT** (latest is the FY2025 10-K, Dec. 18, 2025; prior years filed Dec. 12–18), so expect it within days
 3. Checked against the Assignment Instructions PDF (12/16): TN optional; word ranges set. Remaining assignment items: read READING_A_CASE.md; May's background source; market-size and competitor sources for the Supplement; VERIFICATION_PLEDGE.md; PDF exports with AI disclaimer; two-page report; public repo
 4. Record where the Q4 call transcript PDF came from

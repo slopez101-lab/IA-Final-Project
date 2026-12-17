@@ -1,0 +1,38 @@
+# Verification report: Additional Sources (second check)
+
+Generated: 2026-12-16, ~7:15 PM PT
+Document: case-study/JohnDeere_Additional_Sources.md (4,322 words at start; 4,331 after fixes)
+**Author and verifier were the same session; findings should be treated accordingly.** The author (Santiago Lopez) will check it next.
+
+## What was checked, and how
+
+1. **Quotations vs. the cited source (30 quotations).** A script matched every quoted span against the file of the source number given in its own attribution line, not against any file. Result: 30/30 found in the cited source. Ellipses checked by hand: each joins parts of one answer or one prepared statement; none splices answers to different questions.
+2. **Locators.** Page numbers for the 9 quotations from #8 checked against the page markers in the full Q4 transcript (pp. 6, 10, 12, 16): all correct. Podcast timestamps for #13 checked against the verified-passages file: all 10 correct.
+3. **Speakers, titles and dates** for each quotation re-read against the source: correct.
+4. **Paraphrased claims** (everything not in quotation marks) re-read against the sources. Six were sharper than the source; fixed (below).
+5. **Data tables.** A script confirmed every non-calculated number in Section 3 appears in a source; figures marked *calc.* were recomputed.
+6. **Author names** in the bibliography (#15, #16) confirmed against the reports' title pages.
+7. **Copyright.** Each licensed source (WSJ, Bloomberg, DTN, AgNavigator) is quoted once, in one line of 15 words or fewer.
+
+## Findings and fixes
+
+| # | Where | Problem | Fix |
+|---|---|---|---|
+| 1 | 2.2, AGCO PTx | "whatever the brand" overstates the source's "virtually any brand" | Now "of virtually any brand" |
+| 2 | 2.3, herbicide figures | "Neither has been independently measured" is a claim about the world; the file can only speak for its own sources | "None of the sources in this file measures the savings independently" |
+| 3 | 2.4, repair | "Farm groups" (plural) rests on one group, the National Farmers Union | "Farmers' advocates" |
+| 4 | 2.5, Purdue | "Dealers ... are not yet making money" generalizes from 44% not breaking even | "Many dealers ..." |
+| 5 | 2.5, USDA | "real but small" adds a judgment; the source says "small positive effects" | "positive but small" |
+| 6 | Timeline, 2022 | The class action being brought by farmers comes from the WSJ (#9), not only Deere's release (#11) | Cited #9 and #11 |
+
+After the fixes, the quotation script was run again: 30/30 still match. (Under the kit's rule, a correction round is a change round; the fixes were wording-only and outside quotation marks.)
+
+## Not fixed: noted for the author
+
+- **#13 "the host's fund is a Deere shareholder"** (Overview and bibliography) rests on the NBIM episode page's link to "the fund's investments in the company," seen when the source was captured but not saved to a file. Acceptable as stated in the registry; save that page if you want it documented.
+- **#8 May passages** were checked against the page images by this same AI session. The author's spot-check (e.g., p. 6) is still open in verification-debt.yaml.
+- **Kovar's title** in the #7 attribution uses Deere's September 2026 wording (author's decision); the Q3 transcript lists it slightly differently.
+
+## Result
+
+No quotation errors found. Six paraphrases tightened. The document is ready for the author's own check.
