@@ -1,0 +1,21 @@
+# Verification report: Technical Supplement, Sections 4–5 (strict re-check) and whole document after cuts
+
+Generated: 2026-12-16, ~8:05 PM PT
+Document: case-study/JohnDeere_Supplement.md (1,301 words at start; 1,317 after fixes)
+**Author and verifier were the same session; findings should be treated accordingly.**
+
+Method: every sentence and glossary entry read against its source; the USDA report's own definitions of yield monitors, yield maps, VRT and auto-steer compared with the Supplement's wording; Sections 1–3 re-read after the length cuts; quotations re-matched (10/10) and confirmed traceable through the Additional Sources.
+
+## Findings and fixes
+
+| # | Where | Problem | Fix |
+|---|---|---|---|
+| 1 | §4, precision agriculture | "Guidance has spread furthest" overstated #15, which also says yield maps, soil maps and VRT adoption "has been substantial on corn and soybean acreage"; and "crops such as wheat, cotton and rice" dropped sorghum and the word "winter" | States that adoption varies by tool and crop, names all four crops as the source does, and adds the corn/soybean qualifier |
+| 2 | Glossary, OEM | Marked "(general)" though #14 defines the term | Cited [#14] |
+| 3 | Glossary, retrofit | The word "retrofit" itself comes from #14 ("retrofit kits"); #18 describes the practice without the word | Cited [#14, #18] |
+
+## Checked and correct
+
+USDA tool descriptions and adoption figures (#15); See & Spray description (#2); the three savings figures with "non-residual" (#2, #7, #13); Purdue 7% and the 2024 automation question (#16); May's autonomy definition, the 2025 tillage launch and the 2030 goal (#13); JDLink Boost and Operations Center (#8, pp. 10, 12); JD free to app users (#10); every other glossary entry and its "(general)" marking. Sections 1–3 still read correctly after the cuts.
+
+Quotations: 10/10 match; all traceable through the Additional Sources. Length 1,317 words (target 1,200, +10%; assignment maximum 1,500).

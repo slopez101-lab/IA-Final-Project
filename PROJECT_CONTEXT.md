@@ -13,12 +13,12 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Writing — Additional Sources (4,712 words) and Main Case (2,490 words) drafted and checked Dec. 16; next: Technical Supplement
+**Phase**: All three required documents drafted and checked Dec. 16 (Additional Sources 4,790; Main Case 2,490; Supplement 1,308 words); next: full-package verification, disclaimers, PDF export, Verification Pledge, two-page report
 
 **Documents** (order from `documents.required`):
 - [x] Additional Sources — drafted Dec. 16, `case-study/JohnDeere_Additional_Sources.md`, 4,712 words after adding §2.6 (was 4,322) (target 4,000; range 3,000–5,000). 30 quotations all script-matched to sources; self-checked only, independent check pending
 - [x] Main Case — drafted Dec. 16, `case-study/JohnDeere_Case.md`, 2,490 words (target 2,500; range 1,500–3,000). Opening: Nov. 25 earnings call. Sentence-level checks of all sections + cross-document check (verify-*.log); self-checked only
-- [ ] Supplement — not started (target 1,200)
+- [x] Supplement — drafted Dec. 16, `case-study/JohnDeere_Supplement.md`, 1,308 words (target 1,200, +9%; range 500–1,500). Sentence-level checks while writing; Sections 1–3 strict re-check logged
 - [ ] Teaching Note — not started (not writing: optional and ungraded per the Assignment Instructions; author decided Dec. 16 and removed it from `documents.required`)
 
 ## Source Quality

@@ -1,0 +1,26 @@
+# Verification report: Technical Supplement, Sections 1–3 (strict re-check)
+
+Generated: 2026-12-16, ~8:00 PM PT
+Document: case-study/JohnDeere_Supplement.md (717 words; unchanged in length)
+**Author and verifier were the same session; findings should be treated accordingly.**
+
+Method: every sentence and every table cell read against its source; quotations re-matched by script (6/6) and confirmed traceable through the Additional Sources; figures re-checked against #5, #17, #18, #20.
+
+## Findings and fixes
+
+| # | Where | Problem | Fix |
+|---|---|---|---|
+| 1 | Section 2 heading "The cycle may be turning" | Presented Deere's own forecast as a neutral reading of the market | "Deere expects a recovery" |
+| 2 | Additional Sources §2.6 | Heading and introduction said the passages were from the Main Case only; two now come from the Supplement | Heading and intro updated |
+
+## Checked and correct
+
+- USDA figures and the "above its 2006–25 average" note (#20); Bloomberg paraphrase and quotation (#10)
+- AGCO North American nine-month tractor (−9%) and combine (−10%) figures and the higher-horsepower note (#18); CNH Q3 figures by tractor size and South America (#17)
+- Deere FY2027 industry outlook by region (#5); May's aged-fleet quotation (#8, p. 6)
+- Every cell of the comparison table: periods, sales, research spend, technology approaches, quoted phrases (#5, #8, #17, #18)
+- The note that research measures differ (CNH's R&D is company-wide; AGCO reports engineering expense)
+- The AgNavigator discrepancy: #14 says Deere's full-year net sales and revenues fell 2%; #5 shows Q4 −2% and full year +4%
+- The statement that no source in the case gives a dollar market size
+
+Quotations: 6/6 match; all traceable through the Additional Sources.

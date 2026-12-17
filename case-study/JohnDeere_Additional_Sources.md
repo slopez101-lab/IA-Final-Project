@@ -161,9 +161,9 @@ A trade publication's analysis argues the industry's problem is not technology:
 > "Tractors are not selling because of a lack of AI"
 > — Ryan Daily, AgNavigator, Dec. 9, 2026 [#14]. *Opinion; Daily expects equipment makers to shift innovation priorities away from AI in 2027.*
 
-### 2.6 Further passages quoted in the Main Case
+### 2.6 Further passages quoted in the Main Case and Technical Supplement
 
-These shorter passages appear in the Main Case and are recorded here so that every quotation in the case can be traced to this file.
+These shorter passages appear in the Main Case or the Technical Supplement and are recorded here so that every quotation in those documents can be traced to this file.
 
 **John May**
 - On large agriculture: "farmers are still working through tight margins, increasing input costs, and volatile commodity markets" — Q4 2026 earnings call, Nov. 25, 2026 [#8, p. 6]
@@ -178,6 +178,10 @@ These shorter passages appear in the Main Case and are recorded here so that eve
 - Smart Industrial "accelerates the integration of advanced technology with Deere's legacy of manufacturing excellence" — leadership page for John May [#19]
 - In his earlier roles May "led initiatives to develop the Deere family of smart machines, systems, and solutions" — same page [#19]
 - From the Farmer Data Commitment: "John Deere does not sell your farm data" — Sept. 2026 [#12]
+
+**Passages quoted in the Technical Supplement**
+- Bloomberg News: farmers had become "less willing to invest in the latest model machinery" — Michael Hirtzer, Sept. 1, 2026 [#10]
+- AgNavigator: equipment makers were "rolling out AI assistants or improving their tech stack" — Ryan Daily, Dec. 9, 2026 [#14]
 
 **Gerrit Marx, CEO, CNH Industrial**
 - The Kobelco agreement "positions CNH as the largest pure-play agriculture machinery OEM, with the ability to invest organically and inorganically as the agriculture industry moves toward recovery" — Nov. 9, 2026 [#17]
@@ -338,7 +342,7 @@ Numbers match the citations above. Each entry gives the date, a link, what the s
 - **[4]** **Katie Micik Dehlinger, "Proof Before Purchase: Farmers Want to Know if Technology Will Pay Off Before Buying In,"** DTN/*Progressive Farmer*, Aug. 7, 2026. https://www.dtnpf.com/agriculture/web/AG/equipment/article/2026/08/07/proof-purchase-farmers-want-know-pay. Survey of 258 farmers on how they adopt technology. *Independent.* †
 - **[9]** **Bob Tita, "Deere Settled for $99 Million Over Repair Costs. Farmers Are Still Worried,"** *Wall Street Journal*, Apr. 19, 2026. https://www.wsj.com/business/deere-settled-for-99-million-over-repair-costs-farmers-are-still-worried-4a9dfd34. Farmers' repair costs and the National Farmers Union's response. *Independent.* †
 - **[10]** **Michael Hirtzer, "Deere Launches AI Assistant Named JD to Guide Farmers’ Choices,"** Bloomberg News, Sept. 1, 2026 (also listed at news.bloombergtax.com). Kovar interview on JD and farm data. *Independent.* †
-- **[14]** **Ryan Daily, "Will ag machinery companies rethink their AI strategies in 2027?"** AgNavigator, Dec. 9, 2026. https://www.agnavigator.com/Article/2026/12/09/oems-invested-in-ai-in-2026-did-it-payoff/. Opinion: equipment makers' AI spending has unclear returns. *Independent.* †
+- **[14]** **Ryan Daily, "Will ag machinery companies rethink their AI strategies in 2027?"** AgNavigator, Dec. 9, 2026. https://www.agnavigator.com/Article/2026/12/09/oems-invested-in-ai-in-2026-did-it-payoff/. Opinion: equipment makers' AI spending has unclear returns. **Contains a factual error:** it says Deere's full-year 2026 net sales and revenues fell 2%; Deere's release shows −2% for the fourth quarter and +4% for the year [#5]. *Independent.* †
 - **[16]** **Erickson, B. and Lowenberg-DeBoer, J., *2025 Precision Agriculture Dealership Survey*,** Purdue University and CropLife, July 2025. https://ag.purdue.edu/idaas/_docs/croplife-purdue-precision-dealer-full-report-2025.pdf. Survey of agricultural input dealers (not farmers or Deere dealers) on services, adoption and profitability. *Independent* of Deere (academic authors; magazine co-sponsor). †
 
 ---
