@@ -65,7 +65,7 @@ documents:
     - additional_sources
     - main_case
     - supplement
-    - teaching_note
+    # teaching_note removed 2026-12-16: optional and ungraded in ITEC-617; author chose not to write one
 
   # Target word counts, in words. At roughly 250 words per page:
   #   main_case          2,000-3,000  ( 8-12 pp.)   default 2,500 (10 pp.)

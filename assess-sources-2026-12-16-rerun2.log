@@ -1,0 +1,116 @@
+# Source Assessment Report (second re-run)
+
+Generated: 2026-12-16, ~7:00 PM PT (supersedes assess-sources-2026-12-16-rerun.log, 3:40 PM)
+Case: Deere & Company — Smart Industrial transformation; protagonist John C. May, Chairman and CEO
+Case decision (set by author): whether May should keep Deere's autonomy and AI spending steady through the ag downturn
+Assessor: same AI session that found, captured and registered the sources (self-assessment; the author should review)
+
+What changed since the 3:40 PM run:
+- +3 sources: #17 CNH Q3 2026 results (excerpts), #18 AGCO Q3 2026 results (SEC 8-K, excerpts), #19 Deere's leadership bio of May.
+- May's quotations in #8 (Q4 call, OCR) and #13 (podcast, ASR) were checked against the page images and the audio (verify-source-quotes-2026-12-16.log); the verified passages are in two files in sources/transcripts/.
+- The 60% vs. ~50% herbicide-savings conflict was settled by attribution: both figures are presented side by side, each attributed, neither stated as fact.
+- Copyrighted full texts (#4, #7, #8, #9, #10, #13, #14, #16) moved to the git-ignored sources/_private/ for the public repository. They remain T1 for the author's verification; public readers see stubs and the original URLs.
+- File check: 26 files in sources/ outside _private/, all registered.
+
+## Source Tier Breakdown
+
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 — Primary (full text held by author) | 17 | #1–#16, #19 |
+| T2 — Partial | 2 | #17 CNH, #18 AGCO (hashed excerpts, by design) |
+| T3 — Referenced only | 0 | — |
+| **Total** | **19** | (18 distinct documents: #1 and #6 are the same Q3 release) |
+
+## Source Type Distribution
+
+| Type | Count | T1 | T2 | T3 |
+|------|-------|----|----|----|
+| Primary interviews / transcripts | 3 (#7, #8, #13) | 3 | 0 | 0 |
+| Financial documents | 5 (#1, #5, #6, #17, #18) | 3 | 2 | 0 |
+| News / analysis | 4 (#4, #9, #10, #14) | 4 | 0 | 0 |
+| Industry / government / academic reports | 2 (#15, #16) | 2 | 0 | 0 |
+| Other (company releases, regulator, bio) | 5 (#2, #3, #11, #12, #19) | 5 | 0 | 0 |
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Change | Summary |
+|-----------|-------|------|--------|---------|
+| Depth | 4/5 | GREEN | = | May's own words now verified (#8, #13), plus his career background (#19). Still missing: May's account of alternatives he considered and rejected |
+| Breadth | 5/5 | GREEN | +1 | Executive, regulator, farmers, input dealers, government statistics, academics, trade analyst, and now both main competitors in their own words. Sell-side analysts appear through their questions on the earnings calls (#7, #8). Missing only employees/UAW |
+| Reliability | 4/5 | GREEN | +1 | Quote fidelity checked; the herbicide conflict handled by attribution; competitor R&D and industry-demand figures give independent cross-checks on the downturn. Deere's own outcome claims (savings, engaged acres, JD users) remain Deere-only and must stay attributed |
+| Completeness | 4/5 | GREEN | = | Additional Sources: ample. Main Case: protagonist background now sourced. Supplement: competitive landscape now covered (#14, #17, #18); **total market size is still missing** (only unit-demand changes, no dollar size of the farm-equipment or precision-ag market) |
+| **Dimension average** | **4.25/5** | **GREEN** | +0.5 | |
+
+## Independence cap
+
+Classification change: the two new competitor releases are counted as INTERESTED, not INDEPENDENT. They do not write about Deere, but a competitor has a commercial stake in how the industry and the downturn are described. (The registry first labeled them "independent of Deere"; corrected to match this assessment.)
+
+- INDEPENDENT: 6 (#4 DTN, #9 WSJ, #10 Bloomberg, #14 AgNavigator, #15 USDA, #16 Purdue)
+- INTERESTED: 4 (#3 FTC, party to its case; #13 NBIM, host's fund holds Deere shares; #17 CNH; #18 AGCO)
+- COMPANY: 9 (#1, #2, #5, #6, #7, #8, #11, #12, #19)
+- **independent_share = 6/19 = 31.6%** (6 of 18 distinct documents = 33.3%, exactly on the boundary)
+- **Cap: YELLOW** (1/5 to 1/3 band). The 3:40 PM run had no cap at 37.5%; adding three non-independent sources pushed the share back under one-third.
+- If the competitors were counted as independent of Deere, the share would be 8/19 = 42% and no cap would apply. This report takes the stricter reading.
+
+## Source Integrity
+
+| Source | Tier | Independence | Specific interest | Processing |
+|---|---|---|---|---|
+| #8 Q4 call | T1 | COMPANY | Deere management | OCR; May passages VERIFIED against page images |
+| #13 NBIM podcast | T1 | INTERESTED | Host's fund is a Deere shareholder | ASR; 10 May passages VERIFIED against audio by the author |
+| #17 CNH | T2 | INTERESTED | Competitor | VERBATIM excerpts, each hashed |
+| #18 AGCO | T2 | INTERESTED | Competitor | VERBATIM excerpts, each hashed |
+| #19 May bio | T1 | COMPANY | Deere's description of its CEO | VERBATIM; page out of date (cites 2023 revenue): career facts only |
+
+Other notes carried forward: #14 is opinion; #15's data end in 2019; #16 surveys input dealers, not farmers; #3 states allegations, not findings.
+
+## Minimum Viable Source Check
+
+| Requirement | Status | Details |
+|-------------|--------|---------|
+| T1 primary with protagonist voice | MET | #8, #13 (May passages verified) |
+| T1 financial source | MET | #5, #6 |
+| 2+ news/industry from different pubs | MET | WSJ, Bloomberg, DTN, AgNavigator, USDA, Purdue |
+
+## Bias Check
+
+- Company 9 (47%), interested 4 (21%), independent 6 (32%)
+- **Bias risk: MEDIUM** (unchanged). Company share remains just under half
+- Missing perspectives: Deere employees/UAW; an independent field test of Deere's savings claims
+
+## What the YELLOW cap means for writing
+
+May and Deere's own sources are good evidence of the **reasoning** (why May wants to keep spending, what he says the technology does). They are not evidence of **outcomes** (how much herbicide farmers actually save, how many acres are truly engaged, whether the spending pays back). The reasoning narrative may proceed; outcome claims must be attributed to Deere or backed by #15/#16.
+
+## Gaps and Recommendations
+
+### HIGH PRIORITY (one source fixes both the cap and the Supplement gap)
+- **An independent source on farm-economy size and conditions**, e.g., USDA ERS's latest Farm Income Forecast (government, independent; gives net farm income and the scale of the downturn). Adding one independent source makes the share 7/20 = 35% and lifts the cap
+
+### MEDIUM PRIORITY
+- Total market size for farm equipment or precision agriculture (an independent market estimate; avoid vendor-sponsored market reports)
+- Deere's FY2026 10-K when filed (multi-year R&D series, risk factors)
+
+### NICE TO HAVE
+- Independent field trial of See & Spray savings (university extension)
+- Employee or UAW perspective
+
+## Go / No-Go Recommendation
+
+**YELLOW (capped): Proceed.** The dimension scores alone would be GREEN (4.25). Writing can start now on the Additional Sources document. One independent farm-economy source would lift the cap and fill the Supplement's market gap at the same time. Deere's outcome figures stay attributed as Deere's claims in all documents.
+
+## Suggested Next Steps
+1. Add USDA ERS Farm Income Forecast (or similar independent source) → re-check share
+2. Begin the Additional Sources document
+3. Add the FY26 10-K when filed
+
+---
+
+## Addendum, ~7:02 PM PT: independent source added
+
+- Added **#20 USDA ERS, Highlights from the Farm Income Forecast (Dec. 2, 2026)**: INDEPENDENT (federal statistical agency), T1, VERBATIM, public domain.
+- **independent_share = 7/20 = 35.0%** (7 of 19 distinct documents = 36.8%). Above 1/3: **cap lifted.**
+- Completeness: the Supplement now has farm-economy scale and direction (net farm income $143.6B forecast for 2026, −11.8%; farm debt $606.7B). A dollar size for the farm-equipment or precision-ag market is still absent; unit-demand changes (#17, #18) and farm income (#20) stand in for it.
+- Bias: company 9 (45%), interested 4 (20%), independent 7 (35%). Risk MEDIUM.
+
+**Revised overall: GREEN, 4.25/5 (dimension average; no cap binds).** The rule on outcomes still applies in the writing: Deere's own outcome figures stay attributed to Deere.

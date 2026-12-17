@@ -13,17 +13,17 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Source Collection — 16 sources, re-assessed YELLOW (cap lifted)
+**Phase**: Source Collection complete — 20 sources, GREEN; next: write Additional Sources (outline approved Dec. 16)
 
 **Documents** (order from `documents.required`):
 - [ ] Additional Sources — not started (target 3,000 words, a floor not a ceiling)
 - [ ] Main Case — not started (target 2,500)
 - [ ] Supplement — not started (target 1,500)
-- [ ] Teaching Note — not started (optional and ungraded per the Assignment Instructions of 12/12/2026; config still lists it until the author decides)
+- [ ] Teaching Note — not started (not writing: optional and ungraded per the Assignment Instructions; author decided Dec. 16 and removed it from `documents.required`)
 
 ## Source Quality
 
-**Source Registry**: 16 sources (T1: 16 | T2: 0 | T3: 0). Re-assessed 2026-12-16: **YELLOW, 3.75/5, independence cap lifted** (see assess-sources-2026-12-16-rerun.log).
+**Source Registry**: 20 sources (T1: 18 | T2: 2 | T3: 0). Added Dec. 16 evening: #17 CNH Q3 2026 and #18 AGCO Q3 2026 releases (excerpts; competitor landscape, industry demand, R&D comparison), #19 Deere's bio of May (career and education). Re-assessed ~7:00 PM (assess-sources-2026-12-16-rerun2.log): dimensions 4.25 (GREEN level) but **capped at YELLOW**: independent share 6/19 = 31.6% after counting CNH/AGCO as interested. Then added #20 USDA ERS Farm Income Forecast (Dec. 2, 2026; independent): share 7/20 = 35%, **cap lifted → GREEN 4.25** (addendum in the same log). Still no dollar size for the equipment/precision-ag market. Re-assessed 2026-12-16: **YELLOW, 3.75/5, independence cap lifted** (see assess-sources-2026-12-16-rerun.log).
 - COMPANY: #11 repair-settlement release, #12 JD + Farmer Data Commitment release, #1 Q3 release (web), #5 Q4/FY26 release, #6 Q3 release (full PDF), #2 See & Spray 2025 results, #7 Q3 call transcript, #8 Q4 call transcript (OCR; **May's passages verified** → use the verified-passages file), #13 May on NBIM podcast (ASR; **10 key passages verified by author** → use verified file; host's fund is a Deere shareholder)
 - INDEPENDENT / other party: #3 FTC settlement release (FTC is a party), #4 DTN/Progressive Farmer farmer survey (subscriber sample), #9 WSJ on the $99M settlement (Bob Tita), #10 Bloomberg on JD launch (Michael Hirtzer), #14 AgNavigator analysis on OEM AI spending (Ryan Daily), #15 USDA ERS EIB-248 (2023; data to 2019), #16 CropLife/Purdue 2025 dealer survey
 **Gaps**: FY26 10-K (not yet filed; FY25's was filed Dec. 18); Deere's own statement on the July FTC settlement (its April class-action release is #11); competitor context (CNH, AGCO)
@@ -48,11 +48,11 @@ See `verification-debt.yaml` for details.
 
 ## Open Questions
 
-- **Kovar's title differs across sources** (#7, #10, #12, Farm Journal): settle on the official one before she appears in the case
+- **Kovar's title — settled Dec. 16 (author approved):** use Deere's own wording from its Sept. 2026 JD release (#12): "President, Worldwide Ag & Turf Division: Production and Precision Ag, Americas and Australia" (other sources vary: #7, #10, Farm Journal)
 
 - **Before making the repo public:** remove or reduce full-text copies of licensed sources: #9 WSJ, #10 Bloomberg (personal/subscriber copies), #7–#8 FactSet transcripts, #13 NBIM podcast transcript, and #14 AgNavigator article. See templates/SOURCE_ACQUISITION.md, "Protecting Yourself and Your Sources"
 
-- Teaching Note: **optional and ungraded** (Assignment Instructions, 12/12/2026). Author to decide whether to write one; if not, drop it from `documents.required`.
+- Teaching Note: **optional and ungraded** (Assignment Instructions, 12/12/2026). Author decided Dec. 16 not to write one; removed from `documents.required`.
 - Additional Sources range (3,000–5,000) to confirm against the Assignment Instructions PDF.
 - Unverified claims from the topic rationale: segment name/reporting (needs 10-K/10-Q); HBS cases are paid secondary sources.
 
