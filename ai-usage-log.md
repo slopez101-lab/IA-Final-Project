@@ -196,3 +196,51 @@ To resume, say: *"Please read ai-usage-log.md and PROJECT_CONTEXT.md to catch up
 4. Complete `VERIFICATION_PLEDGE.md`.
 5. Write the two-page report (assignment §2.7).
 6. Before making the repo public: trim the two May-passages files to the quotes the case uses; remove the duplicate Q3 PDF in `case-study/` (author's OK needed); check the FY2026 10-K (not filed as of Dec. 16).
+
+---
+
+## Session 4 — Wednesday, December 16, 2026, 8:10 PM PT
+
+### Opening entry
+
+**Where we left off last session:** All three required documents are drafted and checked by the session that wrote them: Additional Sources (4,790 words), Main Case (2,490) and Technical Supplement (1,317). Everything is committed and pushed (`241f8c5`), and the next step is an independent full quality check run from a fresh session.
+
+**Plan for today:**
+
+- Open Session 4 in this log (done).
+- Run the full quality check (assignment §2.4 prompt, or `verify-all`) from this fresh session, without editing documents while it runs.
+- Review the findings with the author, fix what is confirmed, and re-check the fixes.
+- If time allows: add the AI methodology disclaimer to each document and export PDFs to `exports/` (assignment §2.6), then start `VERIFICATION_PLEDGE.md`.
+
+### Log of work
+
+| Time (PT) | Action | Key prompt used | Helpful AI output | Corrected / verified |
+| --- | --- | --- | --- | --- |
+| 8:10 PM | Opened Session 4 | "Please open ai-usage-log.md and add a new entry for today's session…" | AI read Session 3's closing entry and next-steps list from the file instead of relying on memory, so the plan follows the order the author set | Checked the folder before writing: git shows no uncommitted changes and the local branch matches GitHub at `241f8c5` ("close", 8:08 PM), so nothing happened after Session 3's closing entry. This session did not write the drafts, which meets the kit's condition for an independent check |
+| 8:11 PM | Started the full quality check (`verify-all`). Froze the three documents first: recorded word count, size and checksum of each, and asked the author not to edit until the report | "Please run all quality checks on my case study. Check every factual claim against the sources in sources/, flag any quotes or statistics you cannot trace back to a named source, and identify anything that may be AI-generated rather than sourced" | Followed the kit's rule that a verifier reads but does not fix, so the report describes one fixed version of the documents | Fingerprints re-read at the end (8:17 PM): identical, so the findings hold for the files as they stand |
+| 8:12–8:13 PM | Traced every quotation by script: 123 quoted spans across the three documents, each matched against the files of the source it cites, including the full texts kept in `sources/_private/` | (same prompt) | All 123 traced to a named source; every May quotation matches the author-verified passages files rather than the raw OCR or captions. Speakers confirmed in context for Kovar, Larew, Olson, Hansotia, Marx, Guarnera and Caldwell | 30 raw "misses" were checked by hand: table cells and bibliography titles whose source number sits in a column, all found in the right source. Flagged one attribution: the AgNavigator line quoted as Daily's is the article's subheadline; his own body text says "aren't" |
+| 8:13–8:15 PM | Traced every number in the documents to the source its line cites and recomputed the 12 calculated figures; then checked about 70 claims in context against the source text | (same prompt) | No untraceable statistic and no arithmetic error | **Found a factual error: Purdue's 44% "not breaking even" figure comes from a question asked in 2024, not 2025** (report p. 18), but the Main Case and Additional Sources call it 2025 data. Also found claims that go beyond their cited source: "artificial intelligence" in the See & Spray description is cited to #2, which doesn't say it (May does, in #13); the farmer survey (#4) cited as "critics"; AgNavigator credited with expecting cuts to "autonomy", which it never mentions; R&D "5.7% of net sales" printed next to the $47.7B total, though it is computed on $41.3B |
+| 8:15–8:16 PM | Scanned all unquoted prose for word-for-word runs from sources (a sign of copied, AI-generated wording); checked 19 bibliography links; counted source balance; reviewed `verification-debt.yaml` | (same prompt) | Copy scan found no hidden copying apart from names and titles. One Bloomberg sentence in the Main Case is a near-copy of a licensed source. Links: 16 of 19 load with the right title | 3 links could not be fetched by the tool (Deere's widen.net, WSJ, YouTube): not necessarily broken, so the author needs to click them. The debt file marks the Main Case "verified" on the strength of a read-through; recommended reopening it until the fixes are re-checked |
+| 8:17–8:18 PM | Wrote `verify-all-2026-12-16.log`. Overall status: **Needs Review** (1 error, 9 warnings, 6 minor items). Also flagged that the Additional Sources title says "Keeping" where the other two documents say "Holding" | (same prompt) | Report lists each finding with the line, the source's exact wording and a suggested fix, in priority order | Disclosed in the report that this verifier is a fresh session that did not write the drafts, but is the same AI model, so it is not a human review |
+| 8:21–8:23 PM | Author asked for the fixes, with a fresh session to re-check them. Made 19 edits across the three documents: Purdue's 44% dated to 2024 (Main Case, Additional Sources text, table and bibliography); See & Spray AI claim cited to #13 as well as #2; "critics" replaced with what #4 and #14 each say; AgNavigator's 2027 prediction narrowed to chatbot/platform work; base of the 5.7% R&D share named ($41.3B net sales); Bloomberg sentence rewritten in original words; AgNavigator quotation changed to Daily's body sentence; Additional Sources title now matches ("Holding"); six minor wording fixes | "go ahead and fix and then i'll do another session to re-check" | Each edit was applied only if its original text appeared exactly once, so nothing else in the files could change; originals kept for comparison | Re-ran the quotation trace (124 spans, all traced) and the copy scan on the edited files. Caught one problem in its own edit: a section name in the Supplement had been put in quotation marks, which a quote check would read as a quotation; changed to italics. Updated `verification-debt.yaml` (Main Case item reopened; new item for the corrections) and `PROJECT_CONTEXT.md`. Word counts now: Main Case 2,546, Supplement 1,320, Additional Sources 4,857, all within the assignment's ranges. **This session made the fixes, so it cannot be their verifier** |
+
+### Closing entry
+
+**Session 4 closed: Wednesday, December 16, 2026, 8:23 PM PT.**
+
+**Completed this session:**
+- Ran the full independent quality check (`verify-all-2026-12-16.log`) on a frozen copy of the documents: 123 quotations traced, every figure traced to its cited source, 12 calculations recomputed, about 70 claims checked in context, 19 links tested, source balance counted. Status: Needs Review (1 error, 9 warnings, 6 minor items).
+- Fixed the error and the document-level findings at the author's request (F1, W1–W5, W7, W8, N1–N6). Not fixable from here: W9, the three links the tool could not open (Deere widen.net, WSJ, YouTube).
+
+**Where AI output needed correcting (for the two-page report):**
+- The drafting session dated Purdue's 2024 profitability figure as 2025, although the report says the question was not asked in 2025.
+- It credited sources with claims they don't make: AI in See & Spray cited to a Deere release that doesn't mention AI; a farmer survey cited as "critics"; AgNavigator described as expecting cuts to "autonomy".
+- It left a ratio's base unstated next to a different total (5.7% looked like a share of $47.7B; it is of $41.3B), followed a Bloomberg sentence almost word for word, and quoted an article's subheadline as the author's words.
+- Earlier self-checks by the drafting session had not caught these; a fresh session did. The fixing session then made a small error of its own (a heading put in quotation marks) and caught it.
+
+**Next session (in this order):**
+1. In a **fresh session**, start with the running-log prompt, then ask it to re-check the Session 4 corrections against `verify-all-2026-12-16.log`: confirm each fix landed against the source, and look for anything the corrections broke. Don't edit while it runs.
+2. Click the three links the tool could not open (W9).
+3. Then: AI methodology disclaimer in each document and PDF export to `exports/` (§2.6), `VERIFICATION_PLEDGE.md`, the two-page report (§2.7).
+4. Before making the repo public: trim the two May-passages files; remove the duplicate Q3 PDF in `case-study/` (author's OK); check whether the FY2026 10-K has been filed.
+5. Commit and push this session's changes in GitHub Desktop (5 files changed plus the new verify-all log).

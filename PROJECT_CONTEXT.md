@@ -13,7 +13,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: All three required documents drafted and checked Dec. 16 (Additional Sources 4,790; Main Case 2,490; Supplement 1,308 words); next: full-package verification, disclaimers, PDF export, Verification Pledge, two-page report
+**Phase**: All three required documents drafted Dec. 16. Independent full check run Dec. 16, 8:11 PM (Session 4, `verify-all-2026-12-16.log`): 1 error (Purdue 44% figure misdated 2025 → 2024) and several overstatements, all corrected at 8:21–8:23 PM. Current word counts: Additional Sources 4,857; Main Case 2,546; Supplement 1,320. **Next: a fresh session re-checks the corrections** (did each fix land; did anything new break), then disclaimers, PDF export, Verification Pledge, two-page report
 
 **Documents** (order from `documents.required`):
 - [x] Additional Sources — drafted Dec. 16, `case-study/JohnDeere_Additional_Sources.md`, 4,712 words after adding §2.6 (was 4,322) (target 4,000; range 3,000–5,000). 30 quotations all script-matched to sources; self-checked only, independent check pending
@@ -58,7 +58,7 @@ See `verification-debt.yaml` for details.
 
 ## Next Steps
 
-1. ~~Additional Sources~~, ~~Main Case~~ and ~~Technical Supplement~~ done Dec. 16. **Next: independent full quality check in a fresh session** (assignment §2.4; author's choice), then disclaimers + PDF export (§2.6), VERIFICATION_PLEDGE.md, two-page report (§2.7), make repo public
+1. ~~Additional Sources~~, ~~Main Case~~ and ~~Technical Supplement~~ done Dec. 16. Independent full check done (Session 4); corrections made. **Next: re-check the corrections in a fresh session** (see `verify-all-2026-12-16.log`, Recommendations step 5), then disclaimers + PDF export (§2.6), VERIFICATION_PLEDGE.md, two-page report (§2.7), make repo public
 2. Add the FY26 10-K when filed: **not filed as of Dec. 16, ~6:37 PM PT** (latest is the FY2025 10-K, Dec. 18, 2025; prior years filed Dec. 12–18), so expect it within days
 3. Checked against the Assignment Instructions PDF (12/16): TN optional; word ranges set. Remaining assignment items: read READING_A_CASE.md; May's background source; market-size and competitor sources for the Supplement; VERIFICATION_PLEDGE.md; PDF exports with AI disclaimer; two-page report; public repo
 4. Record where the Q4 call transcript PDF came from

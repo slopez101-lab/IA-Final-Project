@@ -1,4 +1,4 @@
-# Deere & Company: Keeping the Technology Bet Through the Downturn
+# Deere & Company: Holding the Technology Bet Through the Downturn
 ## Additional Sources: Evidence File
 
 *Prepared for ITEC-617, Kogod School of Business, American University, Fall 2026. Draft of Dec. 16, 2026.*
@@ -144,12 +144,12 @@ Farmers' advocates remained doubtful after the first settlement. Rob Larew, pres
 
 ### 2.5 Adoption on the ground: what farmers, dealers and outside observers see
 
-Farmers want proof before they buy. In an August 2026 survey of 258 *Progressive Farmer* subscribers, nearly half called themselves "fast followers" who wait for results on other farms; 62% said return on investment, or the anticipated payback, is most important (respondents could give several answers), and 44% named high up-front cost as the biggest barrier [#4]. One Iowa farmer summed it up:
+Farmers want proof before they buy. In an August 2026 survey of 258 *Progressive Farmer* subscribers, nearly half called themselves "fast followers" who wait for results on other farms; 62% said return on investment, or the anticipated payback, is most important (the shares for different factors add to more than 100%), and 44% named high up-front cost as the biggest barrier [#4]. One Iowa farmer summed it up:
 
 > "Technology is a help, but you've got to know how to maneuver around it"
 > — Jeff Olson, Mount Pleasant, Iowa, quoted by DTN/*Progressive Farmer*, Aug. 7, 2026 [#4]
 
-Many dealers who sell weed-detection services are not yet making money on them. In Purdue University's 2025 survey of agricultural input dealers, machine-vision weed detection on sprayers was one of the three biggest money losers, with 44% of responding dealers reporting they did not break even on it; only 7% of the herbicide applications they made used the technology [#16].
+Many dealers who sold weed-detection services were not making money on them. In Purdue University's 2024 survey of agricultural input dealers (reported in its 2025 report; the question was not repeated in 2025), machine-vision weed detection on sprayers was one of the three biggest money losers, with 44% of responding dealers reporting they did not break even on it. In 2025, only 7% of the herbicide applications they made used the technology [#16].
 
 The measured returns to earlier precision technologies are positive but small. USDA economists summarize research finding positive effects on farmers' net returns of
 
@@ -158,7 +158,7 @@ The measured returns to earlier precision technologies are positive but small. U
 
 A trade publication's analysis argues the industry's problem is not technology:
 
-> "Tractors are not selling because of a lack of AI"
+> "tractors aren't selling because of a lack of AI"
 > — Ryan Daily, AgNavigator, Dec. 9, 2026 [#14]. *Opinion; Daily expects equipment makers to shift innovation priorities away from AI in 2027.*
 
 ### 2.6 Further passages quoted in the Main Case and Technical Supplement
@@ -230,11 +230,11 @@ All figures are as reported by the named source. Figures marked *calc.* were cal
 | Auto-steer guidance, share of planted corn acres | 5.3% (2001) to 58% (2016) | data to 2019 | #15 (USDA) |
 | Farmers' measured gain in net returns | 1.8% soil/yield mapping; 1.5% guidance; 1.1% VRT | published 2023 | #15 (USDA) |
 | Herbicide applications by surveyed input dealers using machine-vision weed detection | 7% | 2025 | #16 (Purdue) |
-| Dealers not breaking even on machine-vision weed detection | 44% | 2025 | #16 (Purdue) |
+| Dealers not breaking even on machine-vision weed detection | 44% | 2024 (not asked in 2025) | #16 (Purdue) |
 | Farmers who say they wait for proven results ("fast followers") | nearly half of 258 | Aug. 2026 | #4 (DTN) |
 | Farmers who wait until a technology is widely used | 32% | Aug. 2026 | #4 (DTN) |
 | Farmers usually among the first to try new tools | 12% | Aug. 2026 | #4 (DTN) |
-| Farmers saying ROI or payback is most important (several answers allowed) | 62% | Aug. 2026 | #4 (DTN) |
+| Farmers saying ROI or payback is most important (shares across factors add to more than 100%) | 62% | Aug. 2026 | #4 (DTN) |
 | Farmers naming up-front cost as biggest barrier | 44% | Aug. 2026 | #4 (DTN) |
 
 ### 3.4 The farm economy (USDA forecast, Dec. 2, 2026) [#20]
@@ -343,8 +343,8 @@ Numbers match the citations above. Each entry gives the date, a link, what the s
 - **[9]** **Bob Tita, "Deere Settled for $99 Million Over Repair Costs. Farmers Are Still Worried,"** *Wall Street Journal*, Apr. 19, 2026. https://www.wsj.com/business/deere-settled-for-99-million-over-repair-costs-farmers-are-still-worried-4a9dfd34. Farmers' repair costs and the National Farmers Union's response. *Independent.* †
 - **[10]** **Michael Hirtzer, "Deere Launches AI Assistant Named JD to Guide Farmers’ Choices,"** Bloomberg News, Sept. 1, 2026 (also listed at news.bloombergtax.com). Kovar interview on JD and farm data. *Independent.* †
 - **[14]** **Ryan Daily, "Will ag machinery companies rethink their AI strategies in 2027?"** AgNavigator, Dec. 9, 2026. https://www.agnavigator.com/Article/2026/12/09/oems-invested-in-ai-in-2026-did-it-payoff/. Opinion: equipment makers' AI spending has unclear returns. **Contains a factual error:** it says Deere's full-year 2026 net sales and revenues fell 2%; Deere's release shows −2% for the fourth quarter and +4% for the year [#5]. *Independent.* †
-- **[16]** **Erickson, B. and Lowenberg-DeBoer, J., *2025 Precision Agriculture Dealership Survey*,** Purdue University and CropLife, July 2025. https://ag.purdue.edu/idaas/_docs/croplife-purdue-precision-dealer-full-report-2025.pdf. Survey of agricultural input dealers (not farmers or Deere dealers) on services, adoption and profitability. *Independent* of Deere (academic authors; magazine co-sponsor). †
+- **[16]** **Erickson, B. and Lowenberg-DeBoer, J., *2025 Precision Agriculture Dealership Survey*,** Purdue University and CropLife, July 2025. https://ag.purdue.edu/idaas/_docs/croplife-purdue-precision-dealer-full-report-2025.pdf. Survey of agricultural input dealers (not farmers or Deere dealers) on services, adoption and profitability; the profitability and automation questions were asked in 2024 and reported here. *Independent* of Deere (academic authors; magazine co-sponsor). †
 
 ---
 
-*Sources: 20 (Company 9, Interested 4, Independent 7). All quotations were matched against the source files by script; May's quotations come from passages checked against page images [#8] or audio [#13]. This document was drafted and checked by the same AI session that gathered the sources, under the author's direction; an independent check is still to be run.*
+*Sources: 20 (Company 9, Interested 4, Independent 7). All quotations were matched against the source files by script; May's quotations come from passages checked against page images [#8] or audio [#13]. This document was drafted and checked by the same AI session that gathered the sources, under the author's direction. An independent check (verify-all, Dec. 16, 2026, by a fresh session) found one misdated figure and several overstatements; these were corrected and the corrections are awaiting re-check by another session.*

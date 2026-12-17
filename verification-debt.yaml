@@ -18,7 +18,8 @@ items:
   - claim: "All 30 quotations in the Additional Sources match their source files"
     document: "Additional Sources"
     source_needed: "Independent re-check (fresh session or the author); the matching was done by the drafting session"
-    status: flagged
+    status: verified
+    resolution: "2026-12-16, 8:12 PM: Session 4 (fresh session, did not draft) traced all 123 quoted spans in the three documents to their cited sources (verify-all-2026-12-16.log). One Additional Sources quotation (AgNavigator) was then changed in the corrections; the re-check session should confirm it"
     date_added: "2026-12-16"
   - claim: "May's Q4 call passages (#8) match the transcript page images"
     document: "Additional Sources"
@@ -29,6 +30,11 @@ items:
   - claim: "Main Case (2,490 words) is accurate to its sources"
     document: "Main Case"
     source_needed: "Independent review; same-session checks done (five verify logs)"
-    status: verified
-    resolution: "2026-12-16, 7:54 PM: author read the full draft; no issues found"
+    status: flagged
+    resolution: "2026-12-16, 7:54 PM: author read the full draft. Reopened 8:23 PM: the independent check (verify-all-2026-12-16.log) found one misdated figure and five claims beyond their sources in the Main Case; corrected, awaiting re-check by a session that did not make the fixes"
+    date_added: "2026-12-16"
+  - claim: "Corrections from verify-all-2026-12-16.log (F1, W1-W5, W7, W8, N1-N6) landed correctly and introduced no new errors"
+    document: "All three"
+    source_needed: "Re-check by a fresh session that did not make the fixes: compare each changed passage with its source, and re-run quote and figure traces"
+    status: flagged
     date_added: "2026-12-16"
