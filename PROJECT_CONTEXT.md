@@ -19,7 +19,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 - [ ] Additional Sources — not started (target 3,000 words, a floor not a ceiling)
 - [ ] Main Case — not started (target 2,500)
 - [ ] Supplement — not started (target 1,500)
-- [ ] Teaching Note — not started (target 1,500; README says optional, config still lists it as required; open question)
+- [ ] Teaching Note — not started (optional and ungraded per the Assignment Instructions of 12/12/2026; config still lists it until the author decides)
 
 ## Source Quality
 
@@ -40,11 +40,11 @@ See `verification-debt.yaml` for details.
 
 - **Case decision (author's choice, 2026-12-16):** whether John May should keep Deere's autonomy and AI spending steady through the ag downturn
 
-- Company: Deere & Company (short name JohnDeere); legal name from AI general knowledge, to confirm against a 10-K cover page
+- Company: Deere & Company (short name JohnDeere); legal name **confirmed 2026-12-16** from the cover page of Deere's FY2025 Form 10-K and Q1 2026 Form 10-Q: "DEERE & COMPANY (Exact name of registrant as specified in its charter)", Delaware, Commission File No. 1-4121
 - Protagonist: John C. May, Chairman and CEO (name/title as given in Source #1)
 - Case type: business
 - Session length: 80 minutes
-- Word counts: Main Case 2,500; Supplement 1,500; Teaching Note 1,500; Additional Sources 3,000 (raised from the setup skill's 2,000 to meet the README's 3,000–5,000 range)
+- Word counts (targets inside the assignment's ranges): Main Case 2,500 (range 1,500–3,000); Supplement 1,200 (500–1,500); Additional Sources 4,000 (3,000–5,000); Teaching Note, if written, 1,500 (1,000–1,500)
 
 ## Open Questions
 
@@ -52,15 +52,15 @@ See `verification-debt.yaml` for details.
 
 - **Before making the repo public:** remove or reduce full-text copies of licensed sources: #9 WSJ, #10 Bloomberg (personal/subscriber copies), #7–#8 FactSet transcripts, #13 NBIM podcast transcript, and #14 AgNavigator article. See templates/SOURCE_ACQUISITION.md, "Protecting Yourself and Your Sources"
 
-- Is the Teaching Note required? README says optional; config lists it. Settle against the Assignment Instructions PDF.
+- Teaching Note: **optional and ungraded** (Assignment Instructions, 12/12/2026). Author to decide whether to write one; if not, drop it from `documents.required`.
 - Additional Sources range (3,000–5,000) to confirm against the Assignment Instructions PDF.
 - Unverified claims from the topic rationale: segment name/reporting (needs 10-K/10-Q); HBS cases are paid secondary sources.
 
 ## Next Steps
 
 1. Write the Additional Sources document (quote May only from the two verified-passages files)
-2. Add the FY26 10-K when filed (expected around Dec. 18)
-3. Confirm Teaching Note requirement and Additional Sources length against the Assignment Instructions PDF
+2. Add the FY26 10-K when filed: **not filed as of Dec. 16, ~6:37 PM PT** (latest is the FY2025 10-K, Dec. 18, 2025; prior years filed Dec. 12–18), so expect it within days
+3. Checked against the Assignment Instructions PDF (12/16): TN optional; word ranges set. Remaining assignment items: read READING_A_CASE.md; May's background source; market-size and competitor sources for the Supplement; VERIFICATION_PLEDGE.md; PDF exports with AI disclaimer; two-page report; public repo
 4. Record where the Q4 call transcript PDF came from
 5. Remove the duplicate Q3 release PDF from `case-study/` (identical copy is in `sources/financial/`); awaiting author OK
 6. Before making the repo public: remove/reduce licensed full-text sources (see Open Questions)

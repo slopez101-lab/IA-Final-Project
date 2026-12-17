@@ -86,11 +86,15 @@ documents:
   #
   # Raise them if your authors have the time and the case genuinely needs the room --
   # /setup-case asks, and you can edit these at any point without redoing anything.
+  # ITEC-617 assignment ranges (Assignment Instructions, updated 12/12/2026):
+  #   Main Case 1,500-3,000; Technical Supplement 500-1,500; Additional Sources
+  #   3,000-5,000; Teaching Note (optional, ungraded) 1,000-1,500.
+  # Targets sit inside each range with headroom below the maximum.
   target_word_counts:
     main_case: 2500
-    supplement: 1500
+    supplement: 1200
     teaching_note: 1500
-    additional_sources: 3000
+    additional_sources: 4000
 
   # Classroom session length in minutes (typical: 75-90)
   session_length_minutes: 80
