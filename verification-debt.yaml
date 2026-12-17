@@ -19,7 +19,7 @@ items:
     document: "Additional Sources"
     source_needed: "Independent re-check (fresh session or the author); the matching was done by the drafting session"
     status: verified
-    resolution: "2026-12-16, 8:12 PM: Session 4 (fresh session, did not draft) traced all 123 quoted spans in the three documents to their cited sources (verify-all-2026-12-16.log). One Additional Sources quotation (AgNavigator) was then changed in the corrections; the re-check session should confirm it"
+    resolution: "2026-12-16, 8:12 PM: Session 4 (fresh session, did not draft) traced all 123 quoted spans in the three documents to their cited sources (verify-all-2026-12-16.log). One Additional Sources quotation (AgNavigator) was then changed in the corrections; the re-check session should confirm it. 8:45 PM: Session 6 confirmed it matches Daily's body text in the private capture (L66), apostrophe style aside"
     date_added: "2026-12-16"
   - claim: "May's Q4 call passages (#8) match the transcript page images"
     document: "Additional Sources"
@@ -30,12 +30,12 @@ items:
   - claim: "Main Case is accurate to its sources"
     document: "Main Case"
     source_needed: "Independent review; same-session checks done (five verify logs)"
-    status: flagged
-    resolution: "2026-12-16, 7:54 PM: author read the full draft. Reopened 8:23 PM: the independent check (verify-all-2026-12-16.log) found one misdated figure and five claims beyond their sources in the Main Case; corrected, awaiting re-check by a session that did not make the fixes. 8:26 PM: Session 5 re-checked those corrections against their sources (all landed except N2 and W5) and then reworded four passages: AGCO engineering-expense sentence (L83), Bloomberg data-misuse sentence (L75), and the Purdue 2025 7% sentence in the Main Case and Additional Sources. These four rewordings need a re-check by a session that did not make them. 8:35 PM: Session 5 self-checked them against #10, #16 and #18 (meaning matches; no 6-word run copied except a short Purdue phrase); a self-check does not close this item"
+    status: verified
+    resolution: "2026-12-16, 7:54 PM: author read the full draft. Reopened 8:23 PM: the independent check (verify-all-2026-12-16.log) found one misdated figure and five claims beyond their sources in the Main Case; corrected, awaiting re-check by a session that did not make the fixes. 8:26 PM: Session 5 re-checked those corrections against their sources (all landed except N2 and W5) and then reworded four passages: AGCO engineering-expense sentence (L83), Bloomberg data-misuse sentence (L75), and the Purdue 2025 7% sentence in the Main Case and Additional Sources. These four rewordings need a re-check by a session that did not make them. 8:35 PM: Session 5 self-checked them against #10, #16 and #18 (meaning matches; no 6-word run copied except a short Purdue phrase); a self-check does not close this item. 8:45 PM: Session 6 (did not make any fixes) re-checked the four rewordings against #10 (private capture L64-67), #16 (pp. 6 and 18) and #18 (income statement table); all match their sources, the Bloomberg sentence shares no 6-word run with the source, and the only copied run is the factual Purdue phrase \"seven percent of herbicide applications used\" in the Main Case. Closed"
     date_added: "2026-12-16"
   - claim: "Corrections from verify-all-2026-12-16.log (F1, W1-W5, W7, W8, N1-N6) landed correctly and introduced no new errors"
     document: "All three"
     source_needed: "Re-check by a fresh session that did not make the fixes: compare each changed passage with its source, and re-run quote and figure traces"
-    status: flagged
-    resolution: "2026-12-16, 8:26 PM: Session 5 (did not make the Session 4 fixes) compared every changed passage with its source. F1, W1-W4, W7, W8, N1, N3-N6 landed correctly. N2 introduced an ungrammatical sentence attributing a capture-file note to AGCO; W5 still followed Bloomberg clause by clause. Session 5 then fixed both plus the Purdue 'they' wording and stale word counts, so this item stays flagged until another session re-checks those four passages"
+    status: verified
+    resolution: "2026-12-16, 8:26 PM: Session 5 (did not make the Session 4 fixes) compared every changed passage with its source. F1, W1-W4, W7, W8, N1, N3-N6 landed correctly. N2 introduced an ungrammatical sentence attributing a capture-file note to AGCO; W5 still followed Bloomberg clause by clause. Session 5 then fixed both plus the Purdue 'they' wording and stale word counts, so this item stays flagged until another session re-checks those four passages. 8:45 PM: Session 6 re-checked the four passages: N2 (Main Case L94) is grammatical, figures $395.7M/$356.8M match #18, and the capture-file comparability note is no longer attributed to AGCO; W5 (Main Case L86) keeps the meaning of #10 with its own structure; the Purdue 7% sentences (Main Case L78, Additional Sources L163) attribute the figure to applications by dealers surveyed in 2025, matching #16 p. 6, and the 44% is dated to 2024 per p. 18. No new errors found. Closed"
     date_added: "2026-12-16"

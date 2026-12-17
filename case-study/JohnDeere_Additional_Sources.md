@@ -319,7 +319,7 @@ Entries before 2025 come from Deere's own biography of May [#19] or Deere's rele
 
 ## AI Development Methodology Note
 
-Claude (Anthropic) drafted this package under the author's direction, using the Agentic AI Case Study Development Starter Kit v4.5.0 (completed Dec. 16, 2026). All sources are public; no one at Deere was interviewed. Every quotation was matched by script to its cited source, and May's transcript passages were checked against page images or audio. Separate Claude sessions checked the package independently and re-checked the corrections; these are not a human review. Two verification-debt items remain open (see the quality report). Deere's FY2026 Form 10-K was not yet filed.
+Claude (Anthropic) drafted this package under the author's direction, using the Agentic AI Case Study Development Starter Kit v4.5.0 (completed Dec. 16, 2026). All sources are public; no one at Deere was interviewed. Every quotation was matched by script to its cited source, and May's transcript passages were checked against page images or audio. Separate Claude sessions checked the package independently and re-checked the corrections; these are not a human review. No verification-debt items remain open (see the quality report). Deere's FY2026 Form 10-K was not yet filed.
 
 ---
 
