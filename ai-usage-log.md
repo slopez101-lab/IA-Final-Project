@@ -168,7 +168,31 @@ To resume, say: *"Please read ai-usage-log.md and PROJECT_CONTEXT.md to catch up
 | 7:59–8:00 PM | Strict re-check of Technical Supplement Sections 1–3 (`verify-supplement-s1-3-2026-12-16.log`). Two small fixes; every figure and table cell confirmed | "yes" | Checking the draft while writing it (the habit built up across the Main Case) left little for the re-check to find this time | Changed a heading that presented Deere's own forecast as a neutral reading ("The cycle may be turning" → "Deere expects a recovery"); updated an Additional Sources heading that no longer described what the section held |
 | 8:00–8:01 PM | Drafted Technical Supplement Sections 4 (Technology Concepts) and 5 (Glossary, 15 terms) with sentence-level checks, then cut to length: 1,434 → 1,308 words (target 1,200; assignment maximum 1,500). All three required documents now drafted | "yes" | Glossary marks which definitions come from the sources and which are general usage, so nothing unsourced passes as sourced. Cut by deleting whole sentences that repeated the case, not by squeezing prose, as the kit advises | **Caught before showing:** the draft said soil maps are built from yield-monitor data (they are not; only yield maps are); called JDLink Boost a "device" when the source only says it improves connectivity; and presented a 2024 dealer-survey question as 2025 results. First draft ran 19% over the target; cut three paragraphs/sentences that duplicated the Main Case |
 | 8:02–8:05 PM | Strict re-check of Technical Supplement Sections 4–5, plus a re-read of Sections 1–3 after the length cuts (`verify-supplement-s4-5-2026-12-16.log`). Three fixes; 1,317 words | "do another re-check before i commit and push" | Compared the Supplement's definitions with the USDA report's own wording | Found that "guidance has spread furthest" overstated the USDA report, which says maps and VRT use on corn and soybeans has also been substantial, and that the AI had shortened USDA's crop list (dropping sorghum and "winter" wheat). Two glossary terms marked "general" turned out to be defined in a source (AgNavigator) and are now cited |
+| 8:05–8:07 PM | Author chose an independent verification: a fresh Cowork session will run the full quality check (assignment step 2.4) instead of this session. AI wrote the closing entry and updated `PROJECT_CONTEXT.md` so the new session starts from an accurate record | "lets go with 1" | AI laid out the kit's rule that the drafting session is the weakest verifier, and offered three options rather than running the check itself | — |
 
 ### Closing entry
 
-*To be added at the end of the session: what was completed and what to tackle next.*
+**Session 3 closed: Wednesday, December 16, 2026, 8:07 PM PT.**
+
+**Completed this session:**
+- **Git:** first commits and pushes; then, at the author's request, removed copyrighted full texts (WSJ, Bloomberg, FactSet transcripts, NBIM captions, AgNavigator, DTN, Purdue report) from the repository and its history. They are kept on the author's computer in git-ignored `sources/_private/`, with a backup bundle. Commits through `656275c` pushed.
+- **Assignment alignment:** read the Assignment Instructions (12/12/2026); set word ranges; Teaching Note dropped (optional, ungraded).
+- **Sources:** added #17 CNH, #18 AGCO, #19 May's bio, #20 USDA farm income forecast (20 sources). Assessment re-run: GREEN 4.25 once #20 lifted the independence cap.
+- **All three required documents drafted:** Additional Sources (4,790 words), Main Case (2,490), Technical Supplement (1,317), each within the assignment's range.
+- **Checks:** sentence-level re-checks of every section, a cross-document consistency check, and the author's own spot-check of May's key quotation (p. 6) and full read of the Main Case. Eight verify logs written.
+
+**Where AI output needed correcting (highlights for the two-page report):**
+- Quotation and context: May's "big enough bets" line answered a question about his biggest personal failure, not about the spending decision; reframed.
+- Dropped qualifiers that changed meaning: Deere's "nearly 50%" applies to **non-residual** herbicide only; the FTC order was a **proposed** order, effective on court approval, and requires access "on fair and reasonable terms", not free tools.
+- Upgraded or invented details in May's bio (roles, an order of jobs the source doesn't give); the podcast host's framing presented as fact ("launched" Smart Industrial).
+- Twelve Main Case quotations bypassed the evidence file; fixed by adding Additional Sources §2.6.
+- A factual error in a source: AgNavigator reported Deere's full-year sales down 2% (Deere: −2% Q4, +4% year).
+- AI's own timestamp errors in this log (rows logged at times that hadn't happened yet), corrected against the clock.
+
+**Next session (tackle in this order):**
+1. In a **fresh session**, start with the running-log prompt, then ask for the full quality check (assignment §2.4 prompt, or `verify-all`). Don't edit documents while it runs.
+2. Review its findings with the author; fix what is confirmed; re-check the fixes.
+3. Add the AI methodology disclaimer to each document and export PDFs to `exports/` (assignment §2.6; file names per Canvas).
+4. Complete `VERIFICATION_PLEDGE.md`.
+5. Write the two-page report (assignment §2.7).
+6. Before making the repo public: trim the two May-passages files to the quotes the case uses; remove the duplicate Q3 PDF in `case-study/` (author's OK needed); check the FY2026 10-K (not filed as of Dec. 16).

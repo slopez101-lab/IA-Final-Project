@@ -58,11 +58,11 @@ See `verification-debt.yaml` for details.
 
 ## Next Steps
 
-1. ~~Additional Sources~~ and ~~Main Case~~ done Dec. 16. Next: Technical Supplement (industry economics, competitive landscape, technology concepts, glossary; target 1,200, range 500–1,500)
+1. ~~Additional Sources~~, ~~Main Case~~ and ~~Technical Supplement~~ done Dec. 16. **Next: independent full quality check in a fresh session** (assignment §2.4; author's choice), then disclaimers + PDF export (§2.6), VERIFICATION_PLEDGE.md, two-page report (§2.7), make repo public
 2. Add the FY26 10-K when filed: **not filed as of Dec. 16, ~6:37 PM PT** (latest is the FY2025 10-K, Dec. 18, 2025; prior years filed Dec. 12–18), so expect it within days
 3. Checked against the Assignment Instructions PDF (12/16): TN optional; word ranges set. Remaining assignment items: read READING_A_CASE.md; May's background source; market-size and competitor sources for the Supplement; VERIFICATION_PLEDGE.md; PDF exports with AI disclaimer; two-page report; public repo
 4. Record where the Q4 call transcript PDF came from
 5. Remove the duplicate Q3 release PDF from `case-study/` (identical copy is in `sources/financial/`); awaiting author OK
 6. Licensed full texts withheld (Dec. 16): moved to git-ignored `sources/_private/`, stubs left in place, git history rewritten; backup bundle in `sources/_private/`. Still to do: author force-pushes; trim the two May-passages files to the quotes the case uses; quote licensed sources only in short excerpts
 
-*Last session: 2026-12-16 (Session 2). See ai-usage-log.md for the full record.*
+*Last session: 2026-12-16 (Session 3, closed 8:07 PM). See ai-usage-log.md for the full record.*
