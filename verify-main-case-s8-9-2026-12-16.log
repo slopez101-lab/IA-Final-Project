@@ -1,0 +1,23 @@
+# Verification report: Main Case, Sections 8–9 and Discussion Questions (strict re-check)
+
+Generated: 2026-12-16, ~7:50 PM PT
+Document: case-study/JohnDeere_Case.md (2,476 words at start; 2,490 after fixes)
+**Author and verifier were the same session; findings should be treated accordingly.**
+
+Method: every sentence read against its source; Deere's Q4 release (#5) searched for any breakout of autonomy/AI spending (none: only general mentions of "technology" and of AI as a business risk); quotations re-matched by script (39/39).
+
+## Findings and fixes
+
+| # | Sentence | Problem | Fix |
+|---|---|---|---|
+| 1 | May "could hold spending steady, as he told investors Deere would" | May said Deere would "keep investing and innovating through the cycle", not hold spending at a level; "steady" put words in his mouth | "keep investing through the cycle, as he had told investors Deere would" |
+| 2 | Slow the program "until farm incomes recovered, as AgNavigator expected" | AgNavigator expected priorities to shift in 2027; it said nothing about farm incomes recovering | "as AgNavigator expected equipment makers to do in 2027" |
+| 3 | CNH "would reinvest about $15 million ... to accelerate" R&D | Source is a full-year forecast ($5M of it in Q3) | "would put about $15 million of this year's tariff refunds toward ..." |
+| 4 | CNH "agreed a deal with Kobelco over its construction business" | Source says "an agreement ... regarding"; "deal over" hinted at a sale the release excerpt does not describe | "reached an agreement with Kobelco regarding its construction business" |
+| 5 | AGCO engineering expense set beside CNH R&D | Not comparable measures, unmarked in the case (the Additional Sources already notes this) | Added "which AGCO reports in place of R&D" |
+| 6 | "AGCO's PTx business" | PTx's status as a business unit is not in the saved excerpts | "PTx offering" |
+| 7 | Question 4: "CNH cut quarterly R&D" | "Cut" implies a decision; the source shows the figure fell, and nine-month R&D was flat | "CNH's quarterly R&D fell" |
+
+Checked and correct: CNH and AGCO figures (#17, #18); Marx and Hansotia quotations and titles; May's "regardless of brand" (#8, p. 12); the statement that #5 does not break out autonomy/AI spending; the statement that no source in the case says May considered a cut.
+
+Quotations: 39/39 match after fixes.

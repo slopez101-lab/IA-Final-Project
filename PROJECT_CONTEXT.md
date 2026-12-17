@@ -13,11 +13,11 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Writing — Additional Sources drafted Dec. 16 (4,322 words); next: Main Case
+**Phase**: Writing — Additional Sources (4,712 words) and Main Case (2,490 words) drafted and checked Dec. 16; next: Technical Supplement
 
 **Documents** (order from `documents.required`):
-- [x] Additional Sources — drafted Dec. 16, `case-study/JohnDeere_Additional_Sources.md`, 4,322 words (target 4,000; range 3,000–5,000). 30 quotations all script-matched to sources; self-checked only, independent check pending
-- [ ] Main Case — not started (target 2,500)
+- [x] Additional Sources — drafted Dec. 16, `case-study/JohnDeere_Additional_Sources.md`, 4,712 words after adding §2.6 (was 4,322) (target 4,000; range 3,000–5,000). 30 quotations all script-matched to sources; self-checked only, independent check pending
+- [x] Main Case — drafted Dec. 16, `case-study/JohnDeere_Case.md`, 2,490 words (target 2,500; range 1,500–3,000). Opening: Nov. 25 earnings call. Sentence-level checks of all sections + cross-document check (verify-*.log); self-checked only
 - [ ] Supplement — not started (target 1,200)
 - [ ] Teaching Note — not started (not writing: optional and ungraded per the Assignment Instructions; author decided Dec. 16 and removed it from `documents.required`)
 
@@ -58,7 +58,7 @@ See `verification-debt.yaml` for details.
 
 ## Next Steps
 
-1. ~~Write the Additional Sources document~~ done Dec. 16. Next: Main Case (offer 2–3 opening scenes; write section by section)
+1. ~~Additional Sources~~ and ~~Main Case~~ done Dec. 16. Next: Technical Supplement (industry economics, competitive landscape, technology concepts, glossary; target 1,200, range 500–1,500)
 2. Add the FY26 10-K when filed: **not filed as of Dec. 16, ~6:37 PM PT** (latest is the FY2025 10-K, Dec. 18, 2025; prior years filed Dec. 12–18), so expect it within days
 3. Checked against the Assignment Instructions PDF (12/16): TN optional; word ranges set. Remaining assignment items: read READING_A_CASE.md; May's background source; market-size and competitor sources for the Supplement; VERIFICATION_PLEDGE.md; PDF exports with AI disclaimer; two-page report; public repo
 4. Record where the Q4 call transcript PDF came from

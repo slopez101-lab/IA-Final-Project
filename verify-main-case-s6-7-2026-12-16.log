@@ -1,0 +1,30 @@
+# Verification report: Main Case, Sections 6–7 (strict re-check), with knock-on fixes to the Additional Sources
+
+Generated: 2026-12-16, ~7:47 PM PT
+Documents: case-study/JohnDeere_Case.md (1,942 → 1,961 words); case-study/JohnDeere_Additional_Sources.md (4,335 → 4,356 words)
+**Author and verifier were the same session; findings should be treated accordingly.**
+
+Method: every sentence in Sections 6–7 read against its source; every quoted string in both documents re-matched by script (including titles in the bibliography, which the earlier checks had skipped).
+
+## Findings and fixes: Main Case
+
+| # | Sentence | Problem | Fix |
+|---|---|---|---|
+| 1 | FTC order "requires Deere ... to make available" | **The order was a proposed stipulated order.** #3: it has the force of law only "when approved and signed by the District Court judge"; the case stated it as in force | "The proposed order, which takes effect once a federal judge approves it, would require ..." |
+| 2 | 2022 suit: farmers "accused Deere of monopolizing repairs by limiting what farmers and independent mechanics could do" | Near-copy of the WSJ's own sentence (licensed source); also stated allegation as accusation without "alleged" | Rewritten in own words with "alleged" |
+| 3 | 62% "named return on investment as the most important factor" | The survey allowed several answers (62%, 55%, 46% sum above 100%); "the most important factor" implies a single choice | Uses the source's wording: ROI "or the anticipated payback, is most important" |
+| 4 | Dealers "were not yet profiting" | "Yet" predicts they will; the source does not | Removed "yet" |
+
+## Findings and fixes: Additional Sources (same issues, found while re-checking)
+
+| # | Where | Problem | Fix |
+|---|---|---|---|
+| 5 | Data table 3.6 | "Deere must give ... repair resources": same two errors as #1 (not free; proposed order) | Rewritten: proposed order, effective on court approval; "make available ... on fair and reasonable terms" |
+| 6 | Timeline, July 8 | Did not say the order awaited court approval | Added "(proposed order filed for court approval)" |
+| 7 | Data table 3.2 | Quoted "Highly engaged" with a capital the source does not have | Lowercase |
+| 8 | Bibliography #3, #10 | Titles typed with straight apostrophes; the sources use curly ones | Matched to source |
+| 9 | Bibliography #19 | Put a title in quotation marks that is the AI's own label, not the page's title | Quotation marks removed |
+
+Checked and correct: all DTN figures (#4); Purdue figures and ranking (#16); USDA guidance and returns figures (#15); AgNavigator paraphrases (#14); Farmer Data Commitment points (#12); Bloomberg paraphrase (#10); April settlement terms and WSJ attribution (#9, #11).
+
+Quotations: Main Case 34/34; Additional Sources all quoted strings match (ellipsis and bracket parts checked separately).

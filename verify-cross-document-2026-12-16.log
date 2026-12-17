@@ -1,0 +1,44 @@
+# Verification report: whole Main Case + cross-document consistency with the Additional Sources
+
+Generated: 2026-12-16, ~7:55 PM PT
+Documents: case-study/JohnDeere_Case.md (2,490 words, unchanged in length); case-study/JohnDeere_Additional_Sources.md (4,356 → 4,712 words)
+**Author and verifier were the same session; findings should be treated accordingly.** Sections 1–9 of the case had each been checked sentence by sentence earlier today (four logs); this pass checks the case as a whole and against the evidence file.
+
+## Checks run
+
+1. **Traceability (kit rule: every quotation the case uses must be traceable through the Additional Sources).** Script compared all 39 quoted strings in the case with the Additional Sources text.
+2. **Quotation fidelity.** Every quoted string in both documents re-matched to its cited source file.
+3. **Numbers.** Every number in the case searched for in the Additional Sources.
+4. **Consistency of key facts** across both documents: herbicide figures (incl. "non-residual"), FTC order status ("proposed", "fair and reasonable terms"), Kovar's title, USDA figures, R&D, engaged acres, See & Spray acres, settlement fund, order term.
+5. **Full read-through** of the case for errors introduced by earlier fixes.
+6. **Assignment requirements** for the Main Case (Instructions §2.3.1).
+
+## Findings and fixes
+
+| # | Finding | Fix |
+|---|---|---|
+| 1 | **12 quotations in the case were not in the Additional Sources** (e.g. "the richest data set in agriculture", Marx's "largest pure-play" line, the Farmer Data Commitment's "does not sell your farm data"). Each was correct against its source, but the chain of custody ran around the evidence file instead of through it | Added Section 2.6 to the Additional Sources, "Further passages quoted in the Main Case", with speaker, date and locator for each; all 12 re-verified against their cited sources. Re-run: 0 case quotations untraceable |
+| 2 | **Broken punctuation from an earlier fix** in The Downturn: `we've controlled," To bring ...` (comma, then a new sentence) | Period inside the quotation, new sentence follows |
+| 3 | The Additional Sources still described the DTN result as 62% naming ROI "the most important factor" (fixed in the case earlier, not in the evidence file) | Same wording as the case, noting several answers were allowed; data table updated |
+| 4 | The case cites DTN's 32% (wait until widely used) and 12% (first to try); neither was in the evidence file's data table | Added both rows to Section 3.3 |
+| 5 | The Additional Sources timeline did not say the April settlement was subject to court approval (the case does) | Added |
+
+Numbers: all case figures appear in the Additional Sources, except $1.78B and $5.03B, which are $1.778B and $5.027B rounded (correct).
+Key facts (item 4): consistent across both documents.
+
+## Assignment requirements (Main Case, §2.3.1)
+
+| Requirement | Status |
+|---|---|
+| Named protagonist with background | Met: John C. May; career and education from #19 |
+| Opening at a moment of decision or tension | Met: Nov. 25, 2026 earnings call |
+| Concrete numbers, dates, investment figures | Met: segment results, R&D, USDA forecast, adoption figures, competitor R&D |
+| Strategic tensions, no obvious right answer | Met: invest vs. protect margins; Deere's proof vs. farmers' proof; data value vs. trust |
+| Multiple perspectives | Met: May and Kovar (company); farmers (DTN); dealers (Purdue); USDA; AgNavigator; CNH and AGCO; FTC; farmers' union |
+| Open ending | Met: three paths, no recommendation; case states that the decision framing is its own |
+| 4–6 discussion questions | Met: 5 |
+| Length 1,500–3,000 words | Met: 2,490 |
+
+## Result
+
+Case and evidence file are consistent. All 39 case quotations are now traceable through the Additional Sources and match their original sources. Remaining open item: an independent review (the author's own read counts).

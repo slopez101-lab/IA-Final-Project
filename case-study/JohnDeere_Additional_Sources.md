@@ -14,7 +14,7 @@ The material comes from 20 sources, numbered as in the bibliography (Section 5) 
 **How to read the sources.** Each source is labeled by who produced it:
 - **Company:** Deere's own releases, earnings calls and executive biography. Good evidence of what Deere's leaders think and decided; not independent evidence of results.
 - **Interested:** parties with a stake, such as competitors CNH and AGCO, the Federal Trade Commission (a party to its own case), and a podcast host whose fund owns Deere shares.
-- **Independent:** news organizations, a trade analyst, USDA and Purdue University researchers.
+- **Independent:** news organizations, a trade publication, USDA and Purdue University researchers.
 
 Deere's figures on outcomes, such as herbicide savings or acres using its software, are presented as Deere's claims.
 
@@ -142,9 +142,9 @@ The government's account of the second:
 
 Farmers' advocates remained doubtful after the first settlement. Rob Larew, president of the National Farmers Union, told the *Wall Street Journal* that "The disparity continues," and said Deere had made similar promises for a decade without delivering [#9].
 
-### 2.5 Adoption on the ground: what farmers, dealers and analysts see
+### 2.5 Adoption on the ground: what farmers, dealers and outside observers see
 
-Farmers want proof before they buy. In an August 2026 survey of 258 *Progressive Farmer* subscribers, nearly half called themselves "fast followers" who wait for results on other farms; 62% named return on investment as the most important factor, and 44% named high up-front cost as the biggest barrier [#4]. One Iowa farmer summed it up:
+Farmers want proof before they buy. In an August 2026 survey of 258 *Progressive Farmer* subscribers, nearly half called themselves "fast followers" who wait for results on other farms; 62% said return on investment, or the anticipated payback, is most important (respondents could give several answers), and 44% named high up-front cost as the biggest barrier [#4]. One Iowa farmer summed it up:
 
 > "Technology is a help, but you've got to know how to maneuver around it"
 > — Jeff Olson, Mount Pleasant, Iowa, quoted by DTN/*Progressive Farmer*, Aug. 7, 2026 [#4]
@@ -156,10 +156,31 @@ The measured returns to earlier precision technologies are positive but small. U
 > "1.8 percent for soil and yield mapping, 1.5 percent for guidance systems, and 1.1 percent for VRT."
 > — USDA Economic Research Service, *Precision Agriculture in the Digital Era*, Feb. 2023 [#15]. *VRT: variable-rate technology. The data end in 2019.*
 
-A trade analyst argues the industry's problem is not technology:
+A trade publication's analysis argues the industry's problem is not technology:
 
 > "Tractors are not selling because of a lack of AI"
 > — Ryan Daily, AgNavigator, Dec. 9, 2026 [#14]. *Opinion; Daily expects equipment makers to shift innovation priorities away from AI in 2027.*
+
+### 2.6 Further passages quoted in the Main Case
+
+These shorter passages appear in the Main Case and are recorded here so that every quotation in the case can be traced to this file.
+
+**John May**
+- On large agriculture: "farmers are still working through tight margins, increasing input costs, and volatile commodity markets" — Q4 2026 earnings call, Nov. 25, 2026 [#8, p. 6]
+- On the FY2027 outlook: Deere's wider forecast ranges "reflect a broader set of possible outcomes" — same call [#8, p. 6]
+- On Operations Center: "the richest data set in agriculture" — same call [#8, p. 12]
+- On data across brands: customers can "manage their entire fleet, regardless of brand" — same call [#8, p. 12]
+- On labor talks: Deere had "a disruption" in the last negotiations and needed "to plan for that this time" — same call [#8, p. 15]
+- On See & Spray: the system can "only spray the weed versus spraying the entire field" — *In Good Company*, Sept. 2026 [#13, 3:04]
+- On machines and software: "without the hard iron, we can't deliver the software that makes the machines better" — same interview [#13, 27:06]
+
+**Deere & Company**
+- Smart Industrial "accelerates the integration of advanced technology with Deere's legacy of manufacturing excellence" — leadership page for John May [#19]
+- In his earlier roles May "led initiatives to develop the Deere family of smart machines, systems, and solutions" — same page [#19]
+- From the Farmer Data Commitment: "John Deere does not sell your farm data" — Sept. 2026 [#12]
+
+**Gerrit Marx, CEO, CNH Industrial**
+- The Kobelco agreement "positions CNH as the largest pure-play agriculture machinery OEM, with the ability to invest organically and inorganically as the agriculture industry moves toward recovery" — Nov. 9, 2026 [#17]
 
 ---
 
@@ -189,11 +210,11 @@ All figures are as reported by the named source. Figures marked *calc.* were cal
 | Measure | Figure | Date | Source |
 |---|---|---|---|
 | Engaged acres in Operations Center | more than 520 million, across nearly 1.2 million connected machines | Aug. 2026 | #7 (Kovar) |
-| "Highly engaged" acres | more than 190 million, "double-digit growth for the year" | Aug. 2026 | #7 (Kovar) |
+| "highly engaged" acres | more than 190 million, "double-digit growth for the year" | Aug. 2026 | #7 (Kovar) |
 | Acres in Operations Center | "more than 500 million" | Nov. 2026 | #8 (May) |
 | See & Spray acres | more than 5 million | 2025 season | #2 |
 | See & Spray: share of North American sprayers on order with it | about one-third | Aug. 2026 | #7 (Kovar) |
-| See & Spray herbicide reduction | 60% (May); "nearly 50%" (Deere release); "more than 50%" (Kovar) | 2025–26 | #13, #2, #7 |
+| See & Spray herbicide reduction | 60% (May); "nearly 50%" of non-residual herbicide (Deere release); "more than 50%" (Kovar) | 2025–26 | #13, #2, #7 |
 | See & Spray in Brazil, first year | take rates about twice North America's first year | Nov. 2026 | #8 (May) |
 | JD assistant, first week of full availability | 6,000+ users, 76 countries, 10,000+ conversations | Nov. 2026 | #8 (May) |
 | Construction tech (grade management, safety, automation) sales | up roughly 30% | FY2026 | #8 (May) |
@@ -207,7 +228,9 @@ All figures are as reported by the named source. Figures marked *calc.* were cal
 | Herbicide applications by surveyed input dealers using machine-vision weed detection | 7% | 2025 | #16 (Purdue) |
 | Dealers not breaking even on machine-vision weed detection | 44% | 2025 | #16 (Purdue) |
 | Farmers who say they wait for proven results ("fast followers") | nearly half of 258 | Aug. 2026 | #4 (DTN) |
-| Farmers naming ROI as most important | 62% | Aug. 2026 | #4 (DTN) |
+| Farmers who wait until a technology is widely used | 32% | Aug. 2026 | #4 (DTN) |
+| Farmers usually among the first to try new tools | 12% | Aug. 2026 | #4 (DTN) |
+| Farmers saying ROI or payback is most important (several answers allowed) | 62% | Aug. 2026 | #4 (DTN) |
 | Farmers naming up-front cost as biggest barrier | 44% | Aug. 2026 | #4 (DTN) |
 
 ### 3.4 The farm economy (USDA forecast, Dec. 2, 2026) [#20]
@@ -242,7 +265,7 @@ Industry demand, as reported by the competitors: in North America, AGCO reports 
 | Item | Figure | Source |
 |---|---|---|
 | Class-action settlement fund (announced Apr. 2026) | $99 million | #9 (WSJ) |
-| FTC order: term during which Deere must give farmers and independent shops dealer-equivalent repair resources | 10 years | #3 |
+| FTC proposed order (effective on court approval): term during which Deere must make dealer-equivalent repair resources available to farmers and independent repair providers, on fair and reasonable terms | 10 years | #3 |
 
 ---
 
@@ -262,9 +285,9 @@ Entries before 2025 come from Deere's own biography of May [#19] or Deere's rele
 | 2025 | Deere launches its first commercial fully autonomous tillage solution for sale (May's account, Sept. 2026: "last year") | #13 |
 | 2025 season | See & Spray used on more than 5 million acres (Deere figure) | #2 |
 | Nov. 2, 2025 | Fiscal 2025 ends: net income $5.027B | #5 |
-| Apr. 6, 2026 | Deere announces settlement of the class-action repair litigation, with no finding of wrongdoing | #11 |
+| Apr. 6, 2026 | Deere announces settlement of the class-action repair litigation, with no finding of wrongdoing (subject to court approval) | #11 |
 | Apr. 19, 2026 | *Wall Street Journal* reports the $99 million settlement fund and farmers' continuing doubts | #9 |
-| July 8, 2026 | FTC and five states announce a 10-year repair settlement with Deere | #3 |
+| July 8, 2026 | FTC and five states announce a 10-year repair settlement with Deere (proposed order filed for court approval) | #3 |
 | Aug. 7, 2026 | DTN/*Progressive Farmer* survey: farmers want proof of payback before buying technology | #4 |
 | Aug. 20, 2026 | Q3 earnings call: Kovar reports 520 million engaged acres and "more than 50%" herbicide savings | #7 |
 | Sept. 1, 2026 | Deere launches the JD AI assistant and its Farmer Data Commitment | #10, #12 |
@@ -293,7 +316,7 @@ Numbers match the citations above. Each entry gives the date, a link, what the s
 - **[8]** **Deere & Co. Q4 2026 Earnings Call, corrected transcript (FactSet CallStreet),** Nov. 25, 2026. Copy supplied by the author; original web location not recorded. May's year-end remarks; his passages were checked against the page images. *Company.* †
 - **[11]** **Deere & Company, "Deere & Company Reaches Settlement in Repair Services Antitrust Litigation,"** PR Newswire, Apr. 6, 2026. https://www.prnewswire.com/news-releases/deere--company-reaches-settlement-in-repair-services-antitrust-litigation-302735143.html. Deere's account of the class-action settlement. *Company.*
 - **[12]** **Deere & Company, "John Deere Introduces JD, the AI Assistant That Helps Farmers Put Their Data to Work,"** Sept. 1, 2026, as republished by CropLife, Sept. 3, 2026. https://www.croplife.com/smart-tech/john-deere-introduces-jd-the-ai-assistant-that-helps-farmers-put-their-data-to-work/. JD launch and the ten-point Farmer Data Commitment. *Company.*
-- **[19]** **Deere & Company, "John May: Chairman of the Board and Chief Executive Officer,"** leadership page, undated. https://www.deere.com/en-us/our-company/explore-john-deere/leadership/john-may. May's career and education; the page's company figures are out of date (2023). *Company.*
+- **[19]** **Deere & Company, leadership page for John May, Chairman of the Board and Chief Executive Officer,** undated. https://www.deere.com/en-us/our-company/explore-john-deere/leadership/john-may. May's career and education; the page's company figures are out of date (2023). *Company.*
 
 ### Executive interview
 
@@ -306,7 +329,7 @@ Numbers match the citations above. Each entry gives the date, a link, what the s
 
 ### Government
 
-- **[3]** **U.S. Federal Trade Commission, "FTC, States Secure Settlement with Deere & Company, Advancing Farmers' Right to Repair,"** July 8, 2026. https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair. Terms of the 10-year repair order; the complaint's claims are allegations, not findings. *Interested:* the FTC was a party to the case.
+- **[3]** **U.S. Federal Trade Commission, "FTC, States Secure Settlement with Deere & Company, Advancing Farmers’ Right to Repair,"** July 8, 2026. https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair. Terms of the 10-year repair order; the complaint's claims are allegations, not findings. *Interested:* the FTC was a party to the case.
 - **[15]** **McFadden, J., Njuki, E. and Griffin, T., *Precision Agriculture in the Digital Era: Recent Adoption on U.S. Farms*,** Economic Information Bulletin 248, USDA Economic Research Service, Feb. 2023. https://www.ers.usda.gov/publications/105893. Adoption trends and measured returns; data end in 2019. *Independent.*
 - **[20]** **USDA Economic Research Service, "Farm Sector Income & Finances: Highlights from the Farm Income Forecast,"** Dec. 2, 2026. https://www.ers.usda.gov/topics/farm-economy/farm-sector-income-finances/highlights-from-the-farm-income-forecast. 2026 forecasts of farm income, debt and working capital. *Independent.*
 
@@ -314,7 +337,7 @@ Numbers match the citations above. Each entry gives the date, a link, what the s
 
 - **[4]** **Katie Micik Dehlinger, "Proof Before Purchase: Farmers Want to Know if Technology Will Pay Off Before Buying In,"** DTN/*Progressive Farmer*, Aug. 7, 2026. https://www.dtnpf.com/agriculture/web/AG/equipment/article/2026/08/07/proof-purchase-farmers-want-know-pay. Survey of 258 farmers on how they adopt technology. *Independent.* †
 - **[9]** **Bob Tita, "Deere Settled for $99 Million Over Repair Costs. Farmers Are Still Worried,"** *Wall Street Journal*, Apr. 19, 2026. https://www.wsj.com/business/deere-settled-for-99-million-over-repair-costs-farmers-are-still-worried-4a9dfd34. Farmers' repair costs and the National Farmers Union's response. *Independent.* †
-- **[10]** **Michael Hirtzer, "Deere Launches AI Assistant Named JD to Guide Farmers' Choices,"** Bloomberg News, Sept. 1, 2026 (also listed at news.bloombergtax.com). Kovar interview on JD and farm data. *Independent.* †
+- **[10]** **Michael Hirtzer, "Deere Launches AI Assistant Named JD to Guide Farmers’ Choices,"** Bloomberg News, Sept. 1, 2026 (also listed at news.bloombergtax.com). Kovar interview on JD and farm data. *Independent.* †
 - **[14]** **Ryan Daily, "Will ag machinery companies rethink their AI strategies in 2027?"** AgNavigator, Dec. 9, 2026. https://www.agnavigator.com/Article/2026/12/09/oems-invested-in-ai-in-2026-did-it-payoff/. Opinion: equipment makers' AI spending has unclear returns. *Independent.* †
 - **[16]** **Erickson, B. and Lowenberg-DeBoer, J., *2025 Precision Agriculture Dealership Survey*,** Purdue University and CropLife, July 2025. https://ag.purdue.edu/idaas/_docs/croplife-purdue-precision-dealer-full-report-2025.pdf. Survey of agricultural input dealers (not farmers or Deere dealers) on services, adoption and profitability. *Independent* of Deere (academic authors; magazine co-sponsor). †
 

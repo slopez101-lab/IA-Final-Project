@@ -1,0 +1,22 @@
+# Verification report: Main Case, Sections 4–5 (strict re-check)
+
+Generated: 2026-12-16, ~7:40 PM PT
+Document: case-study/JohnDeere_Case.md (1,359 words at start; 1,367 after fixes)
+**Author and verifier were the same session; findings should be treated accordingly.**
+
+Method: every sentence read against the source it cites; quotations re-matched by script (28/28); for podcast passages, the surrounding machine-caption text was read for context.
+
+## Findings and fixes
+
+| # | Sentence | Problem | Fix |
+|---|---|---|---|
+| 1 | Deere release put the 2025 average at "nearly 50%" | **Dropped a qualifier that changes the claim:** #2 says customers reduced *non-residual* herbicide use by nearly 50%, not all herbicide. Comparing it directly with May's 60% overstated the conflict | Now "average reduction in non-residual herbicide". Same fix made in the Additional Sources data table (Section 3.2); its quotation in Section 2.3 already carried the qualifier |
+| 2 | Deere chose to "intentionally underproduce retail demand" | Missing context: the podcast shows May described underproduction as a way to bring used-equipment inventories down | Added the purpose, as indirect speech |
+| 3 | "520 million engaged acres in Operations Center" | #7 says "engaged acres across nearly 1.2 million connected machines"; it does not say they are in Operations Center | Removed "in Operations Center" |
+| 4 | About one-third of "new North American sprayers" | #7: "current EOP [early order program] trends suggest ... included on about one-third of North American sprayers on order" | Uses the source's terms: early-order trends, sprayers on order |
+| 5 | Kovar's title paraphrased | The author approved Deere's official wording | Official title used |
+| 6 | May "told analysts" about labor | He was answering one analyst's question | "told an analyst" |
+
+Checked and correct: all USDA figures and the "above its 2006–25 average" note (#20); Deere segment changes, total revenue, net income, FY2027 outlook (#5); R&D share of net sales recalculated (2,360 / 41,292 = 5.7%); Brazil and JD figures (#8, pp. 10, 12); the labor quotation (#8, p. 15); Kovar's "more than 50%" (#7); the sponsored yield research (#2).
+
+Quotations: 28/28 match after fixes.
