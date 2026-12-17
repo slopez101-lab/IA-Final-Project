@@ -1,0 +1,45 @@
+# Source Quote Check (pre-writing)
+
+Generated: 2026-12-16, 3:50 PM PT
+Purpose: make the protagonist's two non-verbatim sources quotable before any document is written (assessment step #3).
+Checker: the same AI session that captured these sources. Treat as a self-check; the author confirms Part B.
+No case documents exist yet, so this checks SOURCE text, not quotations in documents (that is verify-quotes' job later).
+
+## Part A — #8 Q4 2026 earnings call (OCR) → VERIFIED
+
+- Method: every John C. May passage (6 blocks, transcript pages 6, 10, 11, 12, 15, 16) compared word by word against the PDF page images (rendered and viewed in this session).
+- Result: **wording matched on every page.** Differences were OCR misreadings only:
+  - "|" for capital "I" in 6 lines (9 instances), pages 6, 12, 16
+  - "Al" for "AI": 2 instances (page 12 "first AI assistant", page 16 "Orchard AI")
+  - en dash rendered as em dash: 1 (page 16)
+- Output: `sources/transcripts/deere-fy26-q4-may-passages-verified-2026-12-16.md` — May's passages, corrected to the page images, status VERBATIM (verified). Quote May from THIS file, not the raw OCR file.
+- Not checked: other speakers' passages in #8 (Seibert, Norwood, Pulley, analysts). They remain OCR; check against page images before quoting.
+- Author spot-check suggested: page 6, "Our strategy is to keep investing and innovating through the cycle."
+
+## Part B — #13 NBIM podcast (ASR) → VERIFIED BY THE AUTHOR (3:52 PM)
+
+Result: author listened to all 10 passages. 8 confirmed as captured; corrections/confirmations: Q1 "realigned the customer" is correct as spoken (one "and" in author's rendering vs "and and" in captions); Q2 **"60%" confirmed** plus the following sentence; Q3 "SaaS" (captions "SAS"); Q8 **"artificially backed tool" is what he said**: the AI's guess of a caption error was wrong. Output: `sources/transcripts/nbim-may-passages-verified-2026-12-16.md`.
+
+(Original checklist, kept for the record:)
+
+The AI cannot hear audio, so it cannot verify these. Below are the 10 May passages most relevant to the case decision, with links that start the video at the right moment (allow ~5 s before). For each: listen, then mark OK / CORRECTED (write the correct words) / NOT MAY. Total listening time ≈ 6 minutes.
+
+Video: https://www.youtube.com/watch?v=s05gtY4-YWE
+
+| # | Starts | Link | Topic | ASR text to check (as captured) | Notes |
+|---|--------|------|-------|----------------------------------|-------|
+| Q1 | 1:25 | https://www.youtube.com/watch?v=s05gtY4-YWE&t=85s | What Smart Industrial is | "in the past, what we would do is focus on building the best planter and we wanted to shift to helping our customers plant better than they ever had in the past by leveraging technology. So we realigned the customer around production systems and then really invested heavily in technology that would make our customers more productive, more profitable and and more sustainable." | "realigned the customer" may be "realigned the company" — listen |
+| Q2 | 3:04 | https://www.youtube.com/watch?v=s05gtY4-YWE&t=184s | See & Spray result | "we invested heavily in a technology that was not used in agriculture computer vision and we created using artificial intelligence the ability to see the difference between a healthy plant and a weed and only spray the weed versus spraying the entire field. that reduced herbicide application by 60%." | **The 60% figure conflicts with Deere's ~50%.** Confirm he says "60" |
+| Q3 | 3:54 | https://www.youtube.com/watch?v=s05gtY4-YWE&t=234s | Pay-per-acre / SaaS | "what we saw as the opportunity to to shift and allow our customers if they want to uh to pay by the acre or pay by the application allowed us to to spread a very expensive technology across more acres. ... by coming up with a pay as you go or a SAS model, it allows us to get this tech on more acres and help more customers." | "SAS" = SaaS |
+| Q4 | 4:56 | https://www.youtube.com/watch?v=s05gtY4-YWE&t=296s | Adoption despite downturn | "We're seeing right now uh take rates double from last year on the use of the technology. ... if you can demonstrate to true true value, value that hits their income statement, their bottom line, they're willing to invest in the technology and and that's our strategy." | |
+| Q5 | 8:26 | https://www.youtube.com/watch?v=s05gtY4-YWE&t=506s | Autonomy rationale | "we saw an opportunity to make equipment fully autonomous and allow it to do the job better than the grower can by themselves and run this equipment 24 hours a day wi without having to have an operator in the cab. So last year was the first year we launched an a commercial fully autonomous tillage solution for sale" | |
+| Q6 | 9:13 | https://www.youtube.com/watch?v=s05gtY4-YWE&t=553s | 2030 goal | "by 2030, we want to have the corn production system, growing corn in the US fully autonomous. That's our goal. Everything from tillage, planting, spraying, and harvesting the crop, uh, without an operator engaging at all." | "ambition period" before this is likely "ambition, period" |
+| Q7 | 14:19 | https://www.youtube.com/watch?v=s05gtY4-YWE&t=859s | Why 2026 is the bottom | "the reason we believe it's the bottom is all of the stuff that we can control, we've controlled. ... we intentionally underproduce retail demand." | |
+| Q8 | 15:51 | https://www.youtube.com/watch?v=s05gtY4-YWE&t=951s | Right to repair / trust | "our philosophy has always been ... to put the customer first ... make sure that they have access to the parts and the tools that they need uh to fix their equipment. ... We created an amazing uh artificially backed tool now that's available to the customers" | "artificially backed" likely "AI-backed" or "artificial intelligence-backed" — listen |
+| Q9 | 27:06 | https://www.youtube.com/watch?v=s05gtY4-YWE&t=1626s | Mechanical → software shift | "we're going from a very mechanical engineering focused company to much more software development and that shift is difficult because you still need the strong mechanical engineers but you need this new high techch hard to recruit software engineers ... without the hard iron, we can't deliver the software that makes the machines better." | |
+| Q10 | 30:31 | https://www.youtube.com/watch?v=s05gtY4-YWE&t=1831s | Big bets vs. patience | "the frustration I had as an employee coming up that things were going too slow and we weren't making big enough bets. Once you get in this chair, you realize how complicated those decisions are. And I probably would have had more patience" | Speaks directly to the decision |
+
+For passages NOT in the verified file: quote #13 only in indirect speech, or with bracket corrections and the note "Quotations from this source are drawn from an uncorrected machine transcript; bracketed text marks corrections." (AGENTS.md, Quoting Rules)
+
+## Open conflict
+- Herbicide savings: **May said "60%"** (#13, Q2, confirmed by the author) vs Deere's own documents ~50% / "more than 50%" (#2, #7, #8 Seibert p11). The quote is now verified; the FIGURE is not. **Resolved by author (3:56 PM): present both, each attributed to its source.**

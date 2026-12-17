@@ -23,17 +23,17 @@
 # -----------------------------------------------------------------------------
 case:
   # Full company name as it appears in formal documents
-  company_name: "Company Name"           # e.g., "CompanyXYZ, Inc."
+  company_name: "Deere & Company"           # e.g., "CompanyXYZ, Inc."
 
   # Short name for file naming and casual references
-  company_short: "Company"               # e.g., "CompanyXYZ"
+  company_short: "JohnDeere"               # e.g., "CompanyXYZ"
 
   # Brief description of the case topic
-  topic: "Topic Description"             # e.g., "Enterprise AI Transformation"
+  topic: "Deere's Smart Industrial transformation from a traditional equipment manufacturer into a connected software, AI, and autonomy platform (Operations Center, autonomous equipment, See & Spray)"             # e.g., "Enterprise AI Transformation"
 
   # Primary decision-maker the case follows
-  protagonist_name: "Protagonist Name"   # e.g., "Jane Doe"
-  protagonist_title: "Title"             # e.g., "Chief Operating Officer"
+  protagonist_name: "John C. May"   # e.g., "Jane Doe"
+  protagonist_title: "Chairman and Chief Executive Officer"             # e.g., "Chief Operating Officer"
 
   # Case type: "business" or "public_policy"
   case_type: "business"                  # For public policy cases, set to "public_policy"
@@ -43,13 +43,13 @@ case:
 # -----------------------------------------------------------------------------
 course:
   # Course identifier
-  name: "Course Name"                    # e.g., "ITEC-617"
+  name: "ITEC-617"                    # e.g., "ITEC-617"
 
   # School or program name
-  institution: "Institution"             # e.g., "Kogod School of Business"
+  institution: "Kogod School of Business, American University"             # e.g., "Kogod School of Business"
 
   # When the case will be taught
-  semester: "Semester Year"              # e.g., "Spring 2026"
+  semester: "Fall 2026"              # e.g., "Spring 2026"
 
 # -----------------------------------------------------------------------------
 # DOCUMENT SETTINGS

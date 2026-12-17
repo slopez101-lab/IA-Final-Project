@@ -446,3 +446,19 @@ and hands over a pre-filled link — it never posts. That is partly consent and 
 adoption: a mechanism needing a CLI and an authenticated account would have excluded most
 of this kit's actual users, who are professors and students rather than developers. **The
 lowest-friction path that still requires a human decision is usually a link.**
+
+## Case project: Deere & Company (ITEC-617, Fall 2026) — 2026-12-16 (author session 2)
+
+*Recorded during case development, at the author's request, per AGENTS.md: moments where the AI got something wrong are material worth naming. Each entry says what happened, how it was caught, and the lesson.*
+
+**83. An AI "fix" to a quotation would have been a fabrication.** While preparing the podcast quote checklist (#13, machine captions), the AI flagged two phrases as likely caption errors: "realigned the customer" (guessed "company") and "artificially backed tool" (guessed "AI-backed"). The author listened to the audio: **both were what John May actually said.** Had the AI silently "corrected" them, the case would have put words in the protagonist's mouth that he never spoke, and they would have looked more plausible than the truth. Caught because the kit requires checking against the audio rather than fixing by inference. **Lesson: a guess about what someone "must have meant" is not a correction. Only the source can correct a quote.**
+
+**84. An example offered by the AI became the author's answer.** During setup the AI suggested a course line ending "Spring 2027" as an example; the author replied "thats it," then corrected it a minute later to Fall 2026. **Lesson: a pre-filled example the user confirms quickly can slip a wrong detail into the record. Prefer asking for the detail, or flag which part of the example was a guess.**
+
+**85. The AI's first independence call was too generous.** At registration the FTC's settlement release was recorded as "INDEPENDENT of Deere but a party to the case." At assessment time the AI reclassified it as INTERESTED: the FTC was the plaintiff describing its own settlement, and its account of the complaint states allegations, not findings. The independence ratio changed because of it. **Lesson: "not the company" is not the same as "independent." Ask what the producer gains from how the story is told.**
+
+**86. The AI's own checklist had a wrong link.** One of ten timestamped YouTube links (Q9) pointed to 7:06 instead of 27:06. Caught by re-reading every link against its timestamp before handing the list over. **Lesson: verification aids need verifying too. A wrong timestamp would have sent the author to check the wrong words and "confirm" them.**
+
+**87. Invisible characters broke exact-copy checks.** Two web captures failed their checksum comparison: the first source (31 non-breaking spaces) and the JD release reprint (26 narrow no-break spaces), characters that look identical to ordinary spaces. After the first failure the AI normalized non-breaking spaces before comparing, and recorded each normalization in the capture header (later captures had 11, 1 and 1). Without the checksum step, the AI would have registered texts it believed were exact but were not. **Lesson: "looks the same" is not "is the same." A capture is verbatim only when a mechanical comparison says so, and any normalization has to be written down.**
+
+**88. A verified quote is not a verified fact.** The author confirmed on audio that May said See & Spray cut herbicide use "by 60%"; Deere's own published results say about 50% / "more than 50%." The quotation check passed, and the number is still contested. The author chose to present both, attributed. **Lesson: verification answers "did they say it?" Whether it is true needs a separate check against independent or documentary evidence.**

@@ -1,0 +1,87 @@
+# Source Assessment Report (re-run)
+
+Generated: 2026-12-16, 3:40 PM PT (supersedes assess-sources-2026-12-16.log)
+Case: Deere & Company — Smart Industrial transformation; protagonist John C. May, Chairman and CEO
+**Case decision (set by author):** whether May should keep Deere's autonomy and AI spending steady through the ag downturn
+Assessor: same AI session that found, captured and registered the sources (self-assessment; author should review)
+
+What changed since the first run: +3 sources: #14 AgNavigator (Dec. 2026 analysis), #15 USDA ERS EIB-248 (2023), #16 CropLife/Purdue 2025 dealer survey. All files in sources/ checked: 23 files (16 text captures + 7 original PDFs), all registered.
+
+## Source Tier Breakdown
+
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 — Primary (in repo) | 16 | #1–#16 |
+| T2 — Partial | 0 | — |
+| T3 — Referenced only | 0 | — |
+| **Total** | **16** | (15 distinct documents: #1 and #6 are the same Q3 release) |
+
+## Source Type Distribution
+
+| Type | Count | T1 | T2 | T3 |
+|------|-------|----|----|----|
+| Primary interviews / transcripts | 3 (#7, #8, #13) | 3 | 0 | 0 |
+| Financial documents | 3 (#1, #5, #6) | 3 | 0 | 0 |
+| News / analysis | 4 (#4, #9, #10, #14) | 4 | 0 | 0 |
+| Industry / government / academic reports | 2 (#15 USDA, #16 Purdue) | 2 | 0 | 0 |
+| Other (company releases, regulator) | 4 (#2, #11, #12, #3) | 4 | 0 | 0 |
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Change | Summary |
+|-----------|-------|------|--------|---------|
+| Depth | 4/5 | GREEN | = | May at length (#13) and on the Q4 call (#8), and now speaking directly to the decision (keeping R&D through the cycle, 2030 autonomy goal, \"sustained investment\"). Still missing: May's own account of the alternatives he rejected |
+| Breadth | 4/5 | GREEN | +1 | Executive, regulator, farmer, dealer, government statistics, academic and trade-analyst views. Competitors present only through #14 (CNH R&D, AGCO/CNH sales); no CNH/AGCO primary source, no sell-side analyst |
+| Reliability | 3/5 | YELLOW | = | Independent context now exists for adoption (machine vision ~5% of acres per #16; guidance >50% per #15), but Deere's specific outcome figures (herbicide savings, yields, engaged acres) are still Deere-only, the 60% vs ~50% conflict is unresolved, and the protagonist's two richest sources are non-verbatim (#13 ASR, #8 OCR) until checked |
+| Completeness | 4/5 | GREEN | +1 | Additional Sources: ample. Main Case: protagonist, decision and both sides of it now in the record (May/Deere for steady spending; #14, #16, #4 against or skeptical). Supplement: adoption baselines, cost/ROI evidence and barriers from #15, #16. Teaching Note (optional): enough for a debate on the decision |
+| **Overall** | **3.75/5** | **YELLOW** | +0.5 | Average rounds to YELLOW, held there by Reliability alone |
+
+## Source Integrity
+
+- Independent sources: 6 of 16 (#4 DTN, #9 WSJ, #10 Bloomberg, #14 AgNavigator, #15 USDA, #16 Purdue) — **independent_share = 37.5%** (6 of 15 distinct documents = 40%). **Cap: none** (above 1/3). The first run's YELLOW cap is lifted.
+- Interested: #3 FTC (party to the case), #13 NBIM podcast (host's fund holds Deere shares). Company: 8.
+- Cannot support verbatim quotation until checked: #13 (ASR; audio available), #8 (OCR; page images available).
+- New integrity notes: #14 is opinion, to be cited as the author's argument; #15's data end in 2019; #16 surveys input dealers (n=93), not farmers or Deere dealers, and its farmer-adoption numbers are dealer estimates.
+
+## Minimum Viable Source Check
+
+| Requirement | Status | Details |
+|-------------|--------|---------|
+| T1 primary with protagonist voice | MET | #13, #8 (both need checking before verbatim quotes) |
+| T1 financial source | MET | #5, #6 |
+| 2+ news/industry from different pubs | MET | WSJ, Bloomberg, DTN, AgNavigator, USDA, Purdue |
+
+## Bias Check
+
+- Company-generated: 8 of 16 (50%); interested: 2 (12.5%); independent: 6 (37.5%)
+- **Bias risk: MEDIUM** (was HIGH). Company share is now at, not above, half
+- Missing perspectives: CNH/AGCO in their own words; sell-side analyst on Deere's R&D/tech spending; employees/UAW
+
+## Strengths
+- The decision now has a documented case on both sides: Deere/May for sustained investment (#5, #8, #13; DTN Feb. 2026 quote of May on \"sustained investment in research and development throughout the cycle\" noted in search but not captured) versus independent skepticism (#14 \"unclear returns\"; #16 robotics \"not yet materialized,\" 44% of dealers losing money on machine-vision weed detection; #4 farmers want proven ROI; #15 small measured profit effects)
+- Hard numbers for the downturn (#5: PPA operating profit −33%) and for adoption (#15, #16)
+
+## Gaps and Recommendations
+
+### HIGH PRIORITY (to reach GREEN)
+- **Resolve or attribute the herbicide-savings conflict** (May \"60%\" in #13 vs Deere ~50% in #2/#7/#8). Decide which to use and attribute it as Deere's claim
+- **Check #13 and #8 quotations** against the YouTube audio and the PDF page images (the author's deferred step #3)
+
+### MEDIUM PRIORITY
+- Deere's R&D spending trend across the cycle: R&D is $2.360B in FY26 per #5; the FY26 10-K (expected within days) will give the multi-year series and risk language
+- One sell-side or independent analyst view of Deere's tech spending vs. margins
+- CNH or AGCO in their own words on technology spending in the downturn
+
+### NICE TO HAVE
+- Independent field trial of See & Spray savings (university extension)
+- The Feb. 2026 DTN \"Equipment Roundup\" with May's \"sustained investment\" quote (found in search, not captured)
+
+## Go / No-Go Recommendation
+
+**YELLOW: Proceed with caution — closer to GREEN.** The independence cap no longer applies, and the decision is well supported on both sides. Writing can start on the Additional Sources document and the decision narrative. Two things still hold back GREEN, and both are quick: settle the 60%/50% figure, and verify the quotations from #13 and #8 before they appear in any document. Deere's outcome figures should still be presented as Deere's claims.
+
+## Suggested Next Steps
+1. Verify #13 (audio) and #8 (page images) quotations (author's step #3)
+2. Decide how the case handles the 60% vs ~50% herbicide figure
+3. Add the FY26 10-K when filed; optionally an analyst note
+4. Begin the Additional Sources document

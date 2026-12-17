@@ -1,0 +1,109 @@
+# Source Assessment Report
+
+Generated: 2026-12-16, 3:25 PM PT
+Case: Deere & Company — Smart Industrial transformation from equipment manufacturer to connected software, AI, and autonomy platform (Operations Center, autonomy, See & Spray)
+Protagonist: John C. May, Chairman and CEO
+Assessor: the same AI session that found, captured and registered these sources. Treat this as a self-assessment; the author should review the scores and the independence calls.
+
+What was examined: case-config.yaml; sources/Source_Registry.md (13 entries); every file in sources/ (19 files: 13 text captures + 6 original PDFs, all matched to a registry entry, none unregistered). Scores rest on the registry entries and the capture texts read during this session; individual quotations were NOT re-traced for this report (that is verify-quotes' job).
+
+## Source Tier Breakdown
+
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 — Primary (in repo) | 13 | #1–#13 |
+| T2 — Partial | 0 | — |
+| T3 — Referenced only | 0 | — |
+| **Total** | **13** | (12 distinct documents: #1 and #6 are the web and PDF versions of the same Q3 release) |
+
+## Source Type Distribution
+
+| Type | Count | T1 | T2 | T3 |
+|------|-------|----|----|----|
+| Primary interviews / transcripts | 3 (#7 Q3 call, #8 Q4 call, #13 May podcast) | 3 | 0 | 0 |
+| Financial documents | 3 (#1, #5, #6 earnings releases) | 3 | 0 | 0 |
+| News coverage | 3 (#4 DTN, #9 WSJ, #10 Bloomberg) | 3 | 0 | 0 |
+| Industry / analyst reports | 0 | 0 | 0 | 0 |
+| Other (company releases, regulator) | 4 (#2, #11, #12 Deere releases; #3 FTC) | 4 | 0 | 0 |
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Summary |
+|-----------|-------|------|---------|
+| Depth | 4/5 | GREEN | May in his own words at length (#13, 38 min) and on the Q4 call (#8); dated, attributable quotes from May, Kovar, Norwood, Hindman, Caldwell. Missing: a first-person account of one specific decision and its alternatives |
+| Breadth | 3/5 | YELLOW | Six source types; executive, regulator, farmer and dealer voices present. No competitor (CNH, AGCO), no analyst or industry data, no employee/UAW view; little history before 2025 beyond May's own recollection |
+| Reliability | 3/5 | YELLOW | Documents themselves are authoritative, dated, full-text (13/13 T1). But 2 quotation-bearing sources are non-verbatim (#13 ASR, #8 OCR), and outcome claims (See & Spray savings, adoption, engaged acres) are confirmed only by Deere, with one internal conflict (60% vs ~50% herbicide savings) |
+| Completeness | 3/5 | YELLOW | Additional Sources: enough for quotes, data and a 2025–26 timeline. Main Case: protagonist and tensions present, decision point not yet defined. Supplement: industry and competitive context missing. Teaching Note (optional per README): enough for multiple perspectives on right to repair; thin elsewhere |
+| **Overall** | **3.25/5** | **YELLOW** | Average is YELLOW; independence cap is also YELLOW (below) |
+
+## Source Integrity
+
+| Source | Tier | Independence | Specific interest | Processing |
+|--------|------|--------------|-------------------|------------|
+| #1 Q3 release (web) | T1 | COMPANY | Deere's own results release | VERBATIM |
+| #2 See & Spray 2025 results | T1 | COMPANY | Deere performance claims; yield trials Deere-sponsored | VERBATIM (trade reprint) |
+| #3 FTC settlement release | T1 | INTERESTED | FTC was the plaintiff describing its own settlement; states allegations, not findings | VERBATIM |
+| #4 DTN farmer tech survey | T1 | INDEPENDENT | Self-selected subscriber sample (n=258); John Deere Financial ads ran on the page; Deere not named in text | VERBATIM |
+| #5 Q4/FY26 release | T1 | COMPANY | Deere's own results release | EXTRACTED |
+| #6 Q3 release (PDF) | T1 | COMPANY | Same document as #1 | EXTRACTED |
+| #7 Q3 earnings call | T1 | COMPANY | Management remarks (May absent) | EXTRACTED (corrected transcript) |
+| #8 Q4 earnings call | T1 | COMPANY | Management remarks incl. May | **OCR (non-verbatim until checked against page images)** |
+| #9 WSJ, Bob Tita | T1 | INDEPENDENT | — | EXTRACTED (paragraph-order artifact noted) |
+| #10 Bloomberg, Michael Hirtzer | T1 | INDEPENDENT | Reporting independent; quotes are mostly Kovar | EXTRACTED (ignore AI takeaways) |
+| #11 Deere settlement release | T1 | COMPANY | Deere's framing of the class action | VERBATIM |
+| #12 JD + Farmer Data Commitment | T1 | COMPANY | Deere's own data pledges | VERBATIM (trade reprint) |
+| #13 May on NBIM podcast | T1 | INTERESTED | Host's fund (NBIM) is a Deere shareholder; friendly format; May's answers are COMPANY | **ASR (YouTube auto-captions; audio available)** |
+
+- Independent sources: 3 of 13 — **independent_share = 23%** (3 of 12 distinct documents = 25%). **Cap: YELLOW — the outcome/impact layer stays blocked.**
+- Sources that cannot support verbatim quotation: 2 — #13 (ASR), #8 (OCR). Both can be adjudicated (audio / page images exist), so the automatic Reliability downgrade does not strictly apply; Reliability was still held at 3 for the reasons above.
+- **Integrity flags**: #3 FTC was registered as "INDEPENDENT of Deere but a party to the case"; for the ratio it is counted as INTERESTED (a party to the dispute). #4 DTN counted INDEPENDENT despite Deere-brand advertising on the page; the author may judge otherwise.
+
+## Minimum Viable Source Check
+
+| Requirement | Status | Details |
+|-------------|--------|---------|
+| T1 primary with protagonist voice | MET | #13 (May, long-form; ASR) and #8 (May on Q4 call; OCR). Neither is quotable verbatim until checked against audio/page images |
+| T1 financial source | MET | #5 FY26 release (full statements, segment tables), #6 Q3 release |
+| 2+ news/industry from different pubs | MET | WSJ (#9), Bloomberg (#10), DTN/Progressive Farmer (#4) |
+
+## Bias Check
+
+- Company-generated sources: 8 of 13 (62%)
+- Interested (non-company): 2 of 13 (15%)
+- Independent sources: 3 of 13 (23%)
+- **Bias risk: HIGH** (more than half from the company)
+- Missing perspectives: competitors (CNH Industrial, AGCO); sell-side or independent analysts; employees/UAW; independent validation of technology ROI (university/extension trials, USDA data); farm-group primary documents (NFU, right-to-repair advocates' own reports); data-privacy critics
+
+## Strengths
+- Protagonist access is unusually good for a public-company case: a 38-minute interview plus a full earnings call in May's own words
+- Full financials for FY26 with segment detail, so the downturn (PPA operating profit −33%) can be shown with numbers, not adjectives
+- A genuine, documented tension with both sides on record: Deere (#11, #7 Norwood) vs FTC (#3) vs farmers and dealers (#9 WSJ)
+- Every source is full text in the repo with provenance headers and checksums
+
+## Gaps and Recommendations
+
+### HIGH PRIORITY (lifts the YELLOW cap; do before writing outcome claims)
+- **Independent confirmation of technology outcomes.** Right now See & Spray savings, adoption and engaged-acre figures rest on Deere alone (and Deere's own numbers conflict, 60% vs ~50%). Add 2–3 independent sources. Searches: "Purdue Fiechter precision agriculture financial efficiency study"; "USDA ERS precision agriculture adoption report"; "university extension See & Spray trial results"; "targeted spraying herbicide savings independent study"
+- **Competitive context.** Searches: "CNH Industrial precision technology strategy 2026 Reuters"; "AGCO PTx Trimble 2026"; "farm equipment market share North America high horsepower tractors". At 4 more independent sources, independent_share reaches 7/17 = 41%, which removes the cap
+
+### MEDIUM PRIORITY (would strengthen the case)
+- **Define the decision point** (author's call, needed for the Main Case). The sources support at least three: how hard to push pay-per-use/subscription pricing during a downturn; how far to open repair tools and data after the settlements; whether to keep autonomy/AI spending flat through the trough. Pick one before more sourcing, so the next searches can target it
+- **Analyst view:** a sell-side or independent equity note on Deere's recurring-revenue/precision-ag thesis
+- **FY26 10-K** when filed (FY25's was filed Dec. 18, 2025): authoritative for strategy, segment and risk-factor language
+
+### NICE TO HAVE
+- Employee/UAW perspective on the mechanical-to-software shift and workforce reductions
+- Historical anchors: Smart Industrial launch (2020), Blue River acquisition (2017), CES 2023 keynote coverage (DTN, Jan. 6, 2023)
+- The Dec. 7, 2026 ruling on the $99M settlement (linked from #4's page)
+
+## Go / No-Go Recommendation
+
+**YELLOW: Can proceed with caution.**
+
+Writing can start on the parts these sources support well: May's reasoning and stated strategy, the FY26 financial picture, and the right-to-repair dispute with both sides on record. Writing should NOT yet state technology outcomes (herbicide savings, yields, adoption, ROI) as fact, because only Deere vouches for them; present them as Deere's claims until independent confirmation is added. The 60% vs ~50% conflict must be resolved or attributed explicitly.
+
+## Suggested Next Steps
+1. Author decides the case's decision point (see Medium Priority)
+2. Add 3–4 independent sources on technology ROI and competitors (searches above) to clear the cap
+3. Check #13 quotations against the YouTube audio and #8 quotations against the PDF page images before using any of them
+4. Optional: run assess-bias for a fuller perspective-balance report
